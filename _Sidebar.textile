@@ -1,0 +1,37 @@
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="#">
+  <span class="sidebar-brand-text">GraphStorm 0.1 documentation</span>
+ </a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Get Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="install/env-setup.html">Environment Setup</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/quick-start.html">Standalone Mode Quick Start Tutorial</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials/own-data.html">Use Your Own Data Tutorial</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="configuration/index.html">GraphStorm Configurations</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle child pages in navigation</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="configuration/configuration-gconstruction.html">Graph Construction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="configuration/configuration-partition.html">Graph Partition</a></li>
+<li class="toctree-l2"><a class="reference internal" href="configuration/configuration-run.html">Training and Inference</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Scale to Giant Graphs</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="scale/distributed.html">Use GraphStorm in a Distributed Cluster</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Advanced Topics</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="advanced/own-models.html">Use Your Own Models</a></li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
