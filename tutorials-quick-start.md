@@ -18,7 +18,7 @@
 <p>This tutorial will use GraphStorm’s built-in OGB-arxiv dataset for a node classification task to demonstrate these three steps.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>All commands below should be run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="../install/env-setup.html#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare your environment.</p>
+<p>All commands below should be run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="install-env-setup#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare your environment.</p>
 </div>
 <section id="download-and-partition-ogb-arxiv-data">
 <h2>Download  and Partition OGB-arxiv Data<a class="headerlink" href="#download-and-partition-ogb-arxiv-data" title="Permalink to this heading">#</a></h2>
