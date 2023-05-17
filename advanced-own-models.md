@@ -42,7 +42,7 @@
 </pre></div>
 </div>
 <p>The original HGT model implement uses full-graph training and inference mode. Its <code class="docutils literal notranslate"><span class="pre">forward()</span></code> function takes a DGL graph, <code class="docutils literal notranslate"><span class="pre">G</span></code>, and the to-be predicted node type, <code class="docutils literal notranslate"><span class="pre">out_key</span></code>, as input arguments.</p>
-<p>As the <a class="reference internal" href="#use-own-models-prerequisites-2"><span class="std std-ref">Prerequisites</span></a> required, we first revise this model to use mini-batch training and inference mode as shown below.</p>
+<p>As the <a class="reference internal" href="#modify-you-gnn-models-to-use-mini-batch-training-inference"><span class="std std-ref">Prerequisites</span></a> required, we first revise this model to use mini-batch training and inference mode as shown below.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">HGT_mb</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">):</span>
     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">......</span><span class="p">)</span>
         <span class="nb">super</span><span class="p">(</span><span class="n">HGT_mb</span><span class="p">,</span> <span class="bp">self</span><span class="p">)</span><span class="o">.</span><span class="fm">__init__</span><span class="p">()</span>
