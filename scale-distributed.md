@@ -11,7 +11,7 @@
 <h2>Create a GraphStorm Cluster<a class="headerlink" href="#create-a-graphstorm-cluster" title="Permalink to this heading">#</a></h2>
 <section id="setup-the-instance-of-a-cluster">
 <h3>Setup the instance of a cluster<a class="headerlink" href="#setup-the-instance-of-a-cluster" title="Permalink to this heading">#</a></h3>
-<p>A cluster contains several GPU installed instances each of which can run GraphStorm Docker container. For each instance, please follow the <a class="reference internal" href="install-env-setup.html#setup"><span class="std std-ref">Environment Setup</span></a> description to setup GraphStorm Docker container environment. This tutorial uses three EC2 instances in the cluster.</p>
+<p>A cluster contains several GPU installed instances each of which can run GraphStorm Docker container. For each instance, please follow the <a class="reference internal" href="install-env-setup.#setup"><span class="std std-ref">Environment Setup</span></a> description to setup GraphStorm Docker container environment. This tutorial uses three EC2 instances in the cluster.</p>
 </section>
 <section id="setup-of-a-shared-file-system-for-the-cluster">
 <h3>Setup of a shared file system for the cluster<a class="headerlink" href="#setup-of-a-shared-file-system-for-the-cluster" title="Permalink to this heading">#</a></h3>
