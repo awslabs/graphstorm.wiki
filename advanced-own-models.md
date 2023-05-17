@@ -223,14 +223,11 @@
 <h3>Step 4. Handle the unused weights error<a class="headerlink" href="#step-4-handle-the-unused-weights-error" title="Permalink to this heading">#</a></h3>
 <p>Uncommonly seen in the full-graph training or mini-batch training on a single GPU, the unused weights error could frequently occur when we start to train models on multiple GPUs in parallel. PyTorch distributed framework’s inner mechanism causes this problem. One easy way to solve this error is to add a regularization to all trainable parameters into the loss computation like the code blow.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">pred_loss</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_loss_fn</span><span class="p">(</span><span class="n">h</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">target_ntype</span><span class="p">],</span> <span class="n">labels</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">target_ntype</span><span class="p">])</span>
-
 <span class="n">reg_loss</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">tensor</span><span class="p">(</span><span class="mf">0.</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">pred_loss</span><span class="o">.</span><span class="n">device</span><span class="p">)</span>
 <span class="c1"># L2 regularization of dense parameters</span>
 <span class="k">for</span> <span class="n">d_para</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">parameters</span><span class="p">():</span>
     <span class="n">reg_loss</span> <span class="o">+=</span> <span class="n">d_para</span><span class="o">.</span><span class="n">square</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
-
 <span class="n">reg_loss</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">alpha_l2norm</span> <span class="o">*</span> <span class="n">reg_loss</span>
-
 <span class="k">return</span> <span class="n">pred_loss</span> <span class="o">+</span> <span class="n">reg_loss</span>
 </pre></div>
 </div>
