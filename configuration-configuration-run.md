@@ -35,18 +35,18 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>backend</strong>: (<strong>Required</strong>) PyTorch distributed backend, the suggested backend is gloo. Support backends include gloo and nccl</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">backend: gloo</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--backend gloo</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">gloo</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">backend:</span> <span class="pre">gloo</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--backend</span> <span class="pre">gloo</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">gloo</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>verbose</strong>: Set true to print more execution information</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">verbose: false</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--verbose false</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">false</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">verbose:</span> <span class="pre">false</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--verbose</span> <span class="pre">false</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">false</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -59,8 +59,8 @@
 <ul>
 <li><dl class="simple">
 <dt><strong>model_encoder_type</strong>: (<strong>Required</strong>) Graph encoder model used to encode graph data. It can be rgat or rgcn.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">model_encoder_type: rgcn</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--model-encoder-type rgcn</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">model_encoder_type:</span> <span class="pre">rgcn</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--model-encoder-type</span> <span class="pre">rgcn</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -69,14 +69,14 @@
 <li><dl>
 <dt><strong>node_feat_name</strong>: User defined feature name. It accepts two formats: a) <cite>fname</cite>, if a node has node features, the corresponding feature name will be fname; b) <cite>ntype0:feat0 ntype1:featA …</cite>, different node types have different node feature name(s). In the example, “ntype0” has a node feature named “feat0” and “ntype1” has a node feature named “featA”. Note: Characters <cite>:</cite> and ` ` are not allowed to be used in node feature names.  And in Yaml format, need to put each node’s feature in a separated line that starts with a hyphon.</dt><dd><ul>
 <li><dl>
-<dt>Yaml: <code class="docutils literal notranslate">node_feat_name:</code></dt><dd><div class="line-block">
-<div class="line"><code class="docutils literal notranslate">- "ntype1:featA"</code></div>
-<div class="line"><code class="docutils literal notranslate">- "ntype0:feat0"</code></div>
+<dt>Yaml: <code class="docutils literal notranslate"><span class="pre">node_feat_name:</span></code></dt><dd><div class="line-block">
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">&quot;ntype1:featA&quot;</span></code></div>
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">&quot;ntype0:feat0&quot;</span></code></div>
 </div>
 </dd>
 </dl>
 </li>
-<li><p>Argument: <code class="docutils literal notranslate">--node-feat-name "ntype0:feat0 ntype1:featA"</code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--node-feat-name</span> <span class="pre">&quot;ntype0:feat0</span> <span class="pre">ntype1:featA&quot;</span></code></p></li>
 <li><p>Default value: If not provided, there will be no node features used by GraphStorm even graphs have node features attached.</p></li>
 </ul>
 </dd>
@@ -84,17 +84,17 @@
 </li>
 <li><dl class="simple">
 <dt><strong>num_layers</strong>: Number of GNN layers. Must be an integer larger than 0 if given. By default, it is set to 0, which means no GNN layers.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">num_layers: 2</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-layers 2</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_layers:</span> <span class="pre">2</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-layers</span> <span class="pre">2</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>hidden_size</strong>: (<strong>Required</strong>) The dimension of hidden GNN layers. Must be an integer larger than 0. Currently, each GNN layer has the same hidden dimension.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">hidden_size: 128</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--hidden-size 128</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">hidden_size:</span> <span class="pre">128</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--hidden-size</span> <span class="pre">128</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -102,9 +102,9 @@
 </li>
 <li><dl class="simple">
 <dt><strong>use_self_loop</strong>: Set true include self feature as a special relation in relational GNN models. Used by built-in RGCN and RGAT model.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">use_self_loop: false</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--use-self-loop false</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">true</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">use_self_loop:</span> <span class="pre">false</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--use-self-loop</span> <span class="pre">false</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">true</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -117,9 +117,9 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>num_bases</strong>: Number of filter weight matrices. num_bases is used to reduce the overall parameters of a RGCN model. It allows weight metrics of different relation types to share parameters. Note: the number of relation types of the graph used in training must be divisible by num_bases. By default, num_bases is set to -1, which means weight metrics do not share parameters.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">num_bases: 2</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-bases 2</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">-1</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_bases:</span> <span class="pre">2</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-bases</span> <span class="pre">2</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">-1</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -131,9 +131,9 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>num_heads</strong>: Number of attention heads.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">num_heads: 8</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-heads 8</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">4</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_heads:</span> <span class="pre">8</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-heads</span> <span class="pre">8</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">4</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -148,8 +148,8 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>save_model_path</strong>: A path to save GraphStorm model parameters and the corresponding optimizer status. The saved model parameters can be used in inference or model fine-tuning. See restore_model_path for how to retrieve a saved model and restore_optimizer_path for how to retrieve optimizer status.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">save_model_path: /model/checkpoint/</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--save-model-path /model/checkpoint/</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">save_model_path:</span> <span class="pre">/model/checkpoint/</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--save-model-path</span> <span class="pre">/model/checkpoint/</span></code></p></li>
 <li><p>Default value: If not provide, models will not be saved.</p></li>
 </ul>
 </dd>
@@ -157,8 +157,8 @@
 </li>
 <li><dl class="simple">
 <dt><strong>save_embed_path</strong>: A path to save generated node embeddings.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">save_embed_path: /model/emb/</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--save-embed-path /model/emb/</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">save_embed_path:</span> <span class="pre">/model/emb/</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--save-embed-path</span> <span class="pre">/model/emb/</span></code></p></li>
 <li><p>Default value: If not provide, models will not be saved.</p></li>
 </ul>
 </dd>
@@ -166,53 +166,53 @@
 </li>
 <li><dl class="simple">
 <dt><strong>save_model_frequency</strong>: Number of iterations to save model once. By default, GraphStorm will save models at the end of each epoch if save_model_path is provided. A user can set a positive integer, e.g. <cite>N</cite>, to let GraphStorm save models every <cite>N`</cite> iterations (mini-batches).</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">save_model_frequency: 1000</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--save-model-frequency 1000</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">-1</code>. GraphStorm will not save models within an epoch.</p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">save_model_frequency:</span> <span class="pre">1000</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--save-model-frequency</span> <span class="pre">1000</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">-1</span></code>. GraphStorm will not save models within an epoch.</p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>topk_model_to_save</strong>: The number of top best GraphStorm model to save. By default, GraphStorm will keep all the saved models in disk, which will consume huge number of disk space. Users can set a positive integer, e.g. <cite>K</cite>, to let GraphStorm only save <cite>K`</cite> models with the best performance.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">topk_model_to_save: 3</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--topk-model-to-save 3</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0</code>. GraphStorm will save all the saved models in disk.</p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">topk_model_to_save:</span> <span class="pre">3</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--topk-model-to-save</span> <span class="pre">3</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0</span></code>. GraphStorm will save all the saved models in disk.</p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>save_perf_results_path</strong>: Folder path to save performance results of model evaluation.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">save_perf_results_path: /model/results/</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--save-perf-results-path /model/results/</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">None</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">save_perf_results_path:</span> <span class="pre">/model/results/</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--save-perf-results-path</span> <span class="pre">/model/results/</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">None</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>task_tracker</strong>: A task tracker used to formalize and report model performance metrics. Now GraphStorm only supports sagemaker_task_tracker which prints evaluation metrics in a formatted way so that a user can capture those metrics through SageMaker. See Monitor and Analyze Training Jobs Using Amazon CloudWatch Metrics  for more details.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">task_tracker: sagemaker_task_tracker</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--task_tracker sagemaker_task_tracker</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">sagemaker_task_tracker</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">task_tracker:</span> <span class="pre">sagemaker_task_tracker</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--task_tracker</span> <span class="pre">sagemaker_task_tracker</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">sagemaker_task_tracker</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>log_report_frequency</strong>: The frequency of reporting model performance metrics through task_tracker. The frequency is defined by using number of iterations, i.e., every N iterations the evaluation metrics will be reported. (Please note the evaluation metrics should be generated at the reporting iteration. See “eval_frequency” for how evaluation frequency is controlled.)</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">log_report_frequency: 1000</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--log-report-frequency 1000</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">1000</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">log_report_frequency:</span> <span class="pre">1000</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--log-report-frequency</span> <span class="pre">1000</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">1000</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>restore_model_path</strong>: A path where GraphStorm model parameters were saved. For training, if restore_model_path is set, GraphStom will retrieve the model parameters from restore_model_path instead of initializing the parameters. For inference, restore_model_path must be provided.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">restore_model_path: /model/checkpoint/</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--restore-model-path /model/checkpoint/</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">restore_model_path:</span> <span class="pre">/model/checkpoint/</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--restore-model-path</span> <span class="pre">/model/checkpoint/</span></code></p></li>
 <li><p>Default value: This parameter must be provided if users want to restore a saved model.</p></li>
 </ul>
 </dd>
@@ -220,8 +220,8 @@
 </li>
 <li><dl class="simple">
 <dt><strong>restore_optimizer_path</strong>: A path storing optimizer status corresponding to GraphML model parameters. This is used when a user wants to fine-tune a model from a pre-trained one.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">restore_optimizer_path: /model/checkpoint/optimizer</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--restore-optimizer-path /model/checkpoint/optimizer</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">restore_optimizer_path:</span> <span class="pre">/model/checkpoint/optimizer</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--restore-optimizer-path</span> <span class="pre">/model/checkpoint/optimizer</span></code></p></li>
 <li><p>Default value: This parameter must be provided if users want to restore a saved optimizer.</p></li>
 </ul>
 </dd>
@@ -234,27 +234,27 @@
 <p>GraphStorm provides a set of parameters to control training hyper-parameters.</p>
 <ul class="simple">
 <li><dl class="simple">
-<dt><strong>fanout</strong>: The fanout of each GNN layers. The fanouts must be integers larger than 0. The number of fanouts must equal to num_layers. It accepts two formats: a) <cite>“20,10”</cite>, it defines number of neighbors to sample per edge type for each GNN layer with the ith element being the fanout for the ith GNN layer. In the example, the fanout of the 0th GNN layer is 20 and the fanout of the 1st GNN layer is 10. b) <cite>"etype2:20&#64;etype3:20&#64;etype1:10,etype2:10&#64;etype3:4&#64;etype1:2"</cite>. It defines the numbers of neighbors to sample for different edge types for each GNN layers with the i-th element being the fanout for the i-th GNN layer. In the example, the fanouts of etype2, etype3 and etype1 of 0th GNN layer are 20, 20 and 10 respectively and the fanouts of etype2, etype3 and etype1 of 0th GNN layer are 10, 4 and 2 respectively.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">fanout: 10,10</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--fanout 10,10</code></p></li>
-<li><p>Default value: This parameter must be provided by user. But if set the <code class="docutils literal notranslate">--num_layers</code> to be 0, which means there is no GNN layer, no need to specify this configuration.</p></li>
+<dt><strong>fanout</strong>: The fanout of each GNN layers. The fanouts must be integers larger than 0. The number of fanouts must equal to num_layers. It accepts two formats: a) <cite>“20,10”</cite>, it defines number of neighbors to sample per edge type for each GNN layer with the ith element being the fanout for the ith GNN layer. In the example, the fanout of the 0th GNN layer is 20 and the fanout of the 1st GNN layer is 10. b) <cite>&quot;etype2:20&#64;etype3:20&#64;etype1:10,etype2:10&#64;etype3:4&#64;etype1:2&quot;</cite>. It defines the numbers of neighbors to sample for different edge types for each GNN layers with the i-th element being the fanout for the i-th GNN layer. In the example, the fanouts of etype2, etype3 and etype1 of 0th GNN layer are 20, 20 and 10 respectively and the fanouts of etype2, etype3 and etype1 of 0th GNN layer are 10, 4 and 2 respectively.</dt><dd><ul>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">fanout:</span> <span class="pre">10,10</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--fanout</span> <span class="pre">10,10</span></code></p></li>
+<li><p>Default value: This parameter must be provided by user. But if set the <code class="docutils literal notranslate"><span class="pre">--num_layers</span></code> to be 0, which means there is no GNN layer, no need to specify this configuration.</p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>dropout</strong>: Dropout probability. Dropout must be a float value in [0,1). Dropout is applied to every GNN layer(s).</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">dropout: 0.5</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--dropout 0.5</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0.0</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">dropout:</span> <span class="pre">0.5</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--dropout</span> <span class="pre">0.5</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0.0</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>lr</strong>: (<strong>Required</strong>) Learning rate. Learning rate for dense parameters of input encoder, model encoder and decoder.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">lr: 0.5</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--lr 0.5</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">lr:</span> <span class="pre">0.5</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--lr</span> <span class="pre">0.5</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -262,17 +262,17 @@
 </li>
 <li><dl class="simple">
 <dt><strong>num_epochs</strong>: Number of training epochs. Must be integer.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">num_epochs: 5</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-epochs 5</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0</code>. By default only do testing/inference.</p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_epochs:</span> <span class="pre">5</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-epochs</span> <span class="pre">5</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0</span></code>. By default only do testing/inference.</p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>batch_size</strong>: (<strong>Required</strong>) Mini-batch size. It defines the batch size of each trainer. The global batch size equals to the number of trainers multiply the batch_size. For example, suppose we have 2 machines each with 8 GPUs and set batch_size to 128. The global batch size will be 2 * 8 * 128 = 2048.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">batch_size: 128</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--batch_size 128</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">batch_size:</span> <span class="pre">128</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--batch_size</span> <span class="pre">128</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -280,8 +280,8 @@
 </li>
 <li><dl class="simple">
 <dt><strong>sparse_optimizer_lr</strong>: Learning rate of sparse optimizer. Learning rate for the optimizer corresponding to learnable sparse embeddings.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">sparse_optimizer_lr: 0.5</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--sparse-optimizer-lr 0.5</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">sparse_optimizer_lr:</span> <span class="pre">0.5</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--sparse-optimizer-lr</span> <span class="pre">0.5</span></code></p></li>
 <li><p>Default value: Same as lr.</p></li>
 </ul>
 </dd>
@@ -289,27 +289,27 @@
 </li>
 <li><dl class="simple">
 <dt><strong>use_node_embeddings</strong>: Set true to use extra learnable node embedding for each node.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">use_node_embeddings: true</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--use-node-embeddings true</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">false</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">use_node_embeddings:</span> <span class="pre">true</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--use-node-embeddings</span> <span class="pre">true</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">false</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>wd_l2norm</strong>: Weight decay used by torch.optim.Adam.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">wd_l2norm: 0.1</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--wd-l2norm 0.1</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">wd_l2norm:</span> <span class="pre">0.1</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--wd-l2norm</span> <span class="pre">0.1</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>alpha_l2norm</strong>: Coefficiency of the l2 norm of dense parameters. GraphStorm adds a regularization loss, i.e., l2 norm of dense parameters, to the final loss. It uses alpha_l2norm to re-scale the regularization loss. Specifically, loss = loss +  alpha_l2norm * regularization_loss.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">alpha_l2norm: 0.00001</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--alpha-l2norm 0.00001</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0.0</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">alpha_l2norm:</span> <span class="pre">0.00001</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--alpha-l2norm</span> <span class="pre">0.00001</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0.0</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -322,36 +322,36 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>early_stop_burnin_rounds</strong>: Burning period calls to start considering early stop.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">early_stop_burnin_rounds: 100</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--early-stop-burnin-rounds 100</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0.0</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">early_stop_burnin_rounds:</span> <span class="pre">100</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--early-stop-burnin-rounds</span> <span class="pre">100</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0.0</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>early_stop_rounds</strong>: The number of rounds for validation scores used to decide if early stop.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">early_stop_rounds: 5</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--early-stop-rounds 5</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">3.</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">early_stop_rounds:</span> <span class="pre">5</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--early-stop-rounds</span> <span class="pre">5</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">3.</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>early_stop_strategy</strong>: GraphStorm supports two strategies: 1) consecutive_increase and 2) average_increase.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">early_stop_strategy: consecutive_increase</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--early-stop-strategy average_increase</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">average_increase</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">early_stop_strategy:</span> <span class="pre">consecutive_increase</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--early-stop-strategy</span> <span class="pre">average_increase</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">average_increase</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>use_early_stop</strong>: Set true to enable early stop.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">use_early_stop: true</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--use-early-stop true</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">false</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">use_early_stop:</span> <span class="pre">true</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--use-early-stop</span> <span class="pre">true</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">false</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -365,8 +365,8 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>eval_batch_size</strong>: Mini-batch size for computing GNN embeddings in evaluation. You can set eval_batch_size larger than batch_size to speedup GNN embedding computation. To be noted, a larger eval_batch_size will consume more GPU memory.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">eval_batch_size: 1024</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--eval-batch-size 1024</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">eval_batch_size:</span> <span class="pre">1024</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--eval-batch-size</span> <span class="pre">1024</span></code></p></li>
 <li><p>Default value: 10000.</p></li>
 </ul>
 </dd>
@@ -374,36 +374,36 @@
 </li>
 <li><dl class="simple">
 <dt><strong>eval_fanout</strong>: (<strong>Required</strong>) The fanout of each GNN layers used in evaluation and inference. It follows the same format as fanout.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">eval_fanout: "10,10"</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--eval-fanout 10,10</code></p></li>
-<li><p>Default value: This parameter must be provided by user. But if set the <code class="docutils literal notranslate">--num_layers</code> to be 0, which means there is no GNN layer, no need to specify this configuration.</p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">eval_fanout:</span> <span class="pre">&quot;10,10&quot;</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--eval-fanout</span> <span class="pre">10,10</span></code></p></li>
+<li><p>Default value: This parameter must be provided by user. But if set the <code class="docutils literal notranslate"><span class="pre">--num_layers</span></code> to be 0, which means there is no GNN layer, no need to specify this configuration.</p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>use_mini_batch_infer</strong>: Set true to do mini-batch inference during evaluation and inference. Set false to do full-graph inference during evaluation and inference. For node classification/regression and edge classification/regression tasks, if the evaluation set or testing set is small, mini-batch inference can be more efficient as it does not waste resources to compute node embeddings for nodes not used during inference. However, if the test set is large or the task is link prediction, full graph inference (set use_mini_batch_infer to false) is preferred, as it avoids recomputing node embeddings during inference.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">use_mini_batch_infer: false</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--use-mini-batch-infer false</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">true</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">use_mini_batch_infer:</span> <span class="pre">false</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--use-mini-batch-infer</span> <span class="pre">false</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">true</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>eval_frequency</strong>: The frequency of doing evaluation. GraphStorm trainers do evaluation at the end of each epoch. However, for large-scale graphs, training one epoch may take hundreds of thousands of iterations. One may want to do evaluations in the middle of an epoch. When eval_frequency is set, every <strong>eval_frequency</strong> iterations, the trainer will do evaluation once. The evaluation results can be printed and reported. See <strong>log_report_frequency</strong> for more details.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">eval_frequency: 10000</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--eval-frequency 10000</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">sys.maxsize</code>. The system will not do evaluation.</p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">eval_frequency:</span> <span class="pre">10000</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--eval-frequency</span> <span class="pre">10000</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">sys.maxsize</span></code>. The system will not do evaluation.</p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>no_validation</strong>: Set true to avoid do model evaluation (validation) during training.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">no_validation: true</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--no-validation true</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">false</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">no_validation:</span> <span class="pre">true</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--no-validation</span> <span class="pre">true</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">false</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -416,8 +416,8 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>lm_tune_lr</strong>: Learning rate for fine-tuning language model.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">lm_tune_lr: 0.0001</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--lm-tune-lr 0.0001</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">lm_tune_lr:</span> <span class="pre">0.0001</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--lm-tune-lr</span> <span class="pre">0.0001</span></code></p></li>
 <li><p>Default value: same as <strong>lr</strong></p></li>
 </ul>
 </dd>
@@ -425,27 +425,27 @@
 </li>
 <li><dl class="simple">
 <dt><strong>lm_train_nodes</strong>: Number of nodes used in LM model fine-tuning for each different LM model.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">lm_train_nodes: 10</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--lm-train-nodes 10</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">lm_train_nodes:</span> <span class="pre">10</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--lm-train-nodes</span> <span class="pre">10</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>lm_infer_batch_size</strong>: Batch size used in LM model inference.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">lm_infer_batch_size: 10</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--lm-infer-batch-size 10</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">32</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">lm_infer_batch_size:</span> <span class="pre">10</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--lm-infer-batch-size</span> <span class="pre">10</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">32</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>freeze_lm_encoder_epochs</strong>: Before fine-tuning LM model, how many epochs we will take to warmup a GNN model.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">freeze_lm_encoder_epochs: 1</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--freeze-lm-encoder-epochs 1</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">0</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">freeze_lm_encoder_epochs:</span> <span class="pre">1</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--freeze-lm-encoder-epochs</span> <span class="pre">1</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -460,29 +460,29 @@
 <ul>
 <li><dl class="simple">
 <dt><strong>task_type</strong>: (<strong>Required</strong>) Supported task type includes node_classification, node_regression, edge_classification, edge_regression, and link_prediction.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">task_type: node_classification</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--task-type node_classification</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">task_type:</span> <span class="pre">node_classification</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--task-type</span> <span class="pre">node_classification</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl>
-<dt><strong>eval_metric</strong>: Evaluation metric used during evaluation. The input can be a string specifying the evaluation metric to report or a list of strings specifying a list of evaluation metrics to report. The first evaluation metric is treated as the major metric and is used to choose the best trained model. The supported evaluation metrics of classification tasks include <code class="docutils literal notranslate">accuracy</code>, <code class="docutils literal notranslate">precision_recall</code>, <code class="docutils literal notranslate">roc_auc</code>, <code class="docutils literal notranslate">f1_score</code>, <code class="docutils literal notranslate">per_class_f1_score</code>. The supported evaluation metrics of regression tasks include <code class="docutils literal notranslate">rmse</code> and <code class="docutils literal notranslate">mse</code>. The supported evaluation metrics of link prediction tasks include <code class="docutils literal notranslate">mrr</code>.</dt><dd><ul>
+<dt><strong>eval_metric</strong>: Evaluation metric used during evaluation. The input can be a string specifying the evaluation metric to report or a list of strings specifying a list of evaluation metrics to report. The first evaluation metric is treated as the major metric and is used to choose the best trained model. The supported evaluation metrics of classification tasks include <code class="docutils literal notranslate"><span class="pre">accuracy</span></code>, <code class="docutils literal notranslate"><span class="pre">precision_recall</span></code>, <code class="docutils literal notranslate"><span class="pre">roc_auc</span></code>, <code class="docutils literal notranslate"><span class="pre">f1_score</span></code>, <code class="docutils literal notranslate"><span class="pre">per_class_f1_score</span></code>. The supported evaluation metrics of regression tasks include <code class="docutils literal notranslate"><span class="pre">rmse</span></code> and <code class="docutils literal notranslate"><span class="pre">mse</span></code>. The supported evaluation metrics of link prediction tasks include <code class="docutils literal notranslate"><span class="pre">mrr</span></code>.</dt><dd><ul>
 <li><dl>
-<dt>Yaml: <code class="docutils literal notranslate">eval_metric:</code></dt><dd><div class="line-block">
-<div class="line"><code class="docutils literal notranslate">- accuracy</code></div>
-<div class="line"><code class="docutils literal notranslate">- precision_recall</code></div>
+<dt>Yaml: <code class="docutils literal notranslate"><span class="pre">eval_metric:</span></code></dt><dd><div class="line-block">
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">accuracy</span></code></div>
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">precision_recall</span></code></div>
 </div>
 </dd>
 </dl>
 </li>
-<li><p>Argument: <code class="docutils literal notranslate">--eval-metric accuracy precision_recall</code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--eval-metric</span> <span class="pre">accuracy</span> <span class="pre">precision_recall</span></code></p></li>
 <li><dl class="simple">
 <dt>Default value:</dt><dd><ul class="simple">
-<li><p>For classification tasks, the default value is <code class="docutils literal notranslate">accuracy</code>.</p></li>
-<li><p>For regression tasks, the default value is <code class="docutils literal notranslate">rmse</code>.</p></li>
-<li><p>For link prediction tasks, the default value is <code class="docutils literal notranslate">mrr</code>.</p></li>
+<li><p>For classification tasks, the default value is <code class="docutils literal notranslate"><span class="pre">accuracy</span></code>.</p></li>
+<li><p>For regression tasks, the default value is <code class="docutils literal notranslate"><span class="pre">rmse</span></code>.</p></li>
+<li><p>For link prediction tasks, the default value is <code class="docutils literal notranslate"><span class="pre">mrr</span></code>.</p></li>
 </ul>
 </dd>
 </dl>
@@ -497,9 +497,9 @@
 <h3>Classification and Regression Task<a class="headerlink" href="#classification-and-regression-task" title="Permalink to this heading">#</a></h3>
 <ul class="simple">
 <li><dl class="simple">
-<dt><strong>label_field</strong>: (<strong>Required</strong>) The field name of labelled data in the graph data. For node classification tasks, GraphStorm use <code class="docutils literal notranslate">graph.nodes[target_ntype].data[label_field]</code> to access node labels. For edge classification tasks, GraphStorm use <code class="docutils literal notranslate">graph.edges[target_etype].data[label_field]</code> to access edge labels.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">label_field: color</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--label-field color</code></p></li>
+<dt><strong>label_field</strong>: (<strong>Required</strong>) The field name of labelled data in the graph data. For node classification tasks, GraphStorm use <code class="docutils literal notranslate"><span class="pre">graph.nodes[target_ntype].data[label_field]</span></code> to access node labels. For edge classification tasks, GraphStorm use <code class="docutils literal notranslate"><span class="pre">graph.edges[target_etype].data[label_field]</span></code> to access edge labels.</dt><dd><ul>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">label_field:</span> <span class="pre">color</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--label-field</span> <span class="pre">color</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -507,8 +507,8 @@
 </li>
 <li><dl class="simple">
 <dt><strong>num_classes</strong>: (<strong>Required</strong>) The cardinality of labels in a classification task. Used by node classification and edge classification.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">num_classes: 10</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-classes 10</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_classes:</span> <span class="pre">10</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-classes</span> <span class="pre">10</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -516,35 +516,35 @@
 </li>
 <li><dl class="simple">
 <dt><strong>multilabel</strong>: If set to true, the task is a multi-label classification task. Used by node classification and edge classification.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">multilabel: true</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--multilabel true</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">false</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">multilabel:</span> <span class="pre">true</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--multilabel</span> <span class="pre">true</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">false</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>multilabel_weights</strong>: Used to specify label weight of each class in a multi-label classification task. This is used together with <strong>multilabel</strong>. It is feed into <code class="docutils literal notranslate">torch.nn.BCEWithLogitsLoss</code>. The weights should be in the following format <cite>0.1,0.2,0.3,0.1,0.0</cite>. Each field represents a weight for a class. Suppose there are 3 classes. The multilabel_weights is set to <cite>0.1,0.2,0.3</cite>. Class 0 will have weight of 0.1, class 1 will have weight of 0.2 and class 2 will have weight of 0.3. For more details, see <a class="reference external" href="https://pytorch.org/docs/stable/generated/torch.nn.BCEWithLogitsLoss.html">BCEWithLogitsLoss</a>. If not provided, all classes are treated equally.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">multilabel_weights: 0.1,0.2,0.3</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--multilabel-weights 0.1,0.2,0.3</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">None</code></p></li>
+<dt><strong>multilabel_weights</strong>: Used to specify label weight of each class in a multi-label classification task. This is used together with <strong>multilabel</strong>. It is feed into <code class="docutils literal notranslate"><span class="pre">torch.nn.BCEWithLogitsLoss</span></code>. The weights should be in the following format <cite>0.1,0.2,0.3,0.1,0.0</cite>. Each field represents a weight for a class. Suppose there are 3 classes. The multilabel_weights is set to <cite>0.1,0.2,0.3</cite>. Class 0 will have weight of 0.1, class 1 will have weight of 0.2 and class 2 will have weight of 0.3. For more details, see <a class="reference external" href="https://pytorch.org/docs/stable/generated/torch.nn.BCEWithLogitsLoss.html">BCEWithLogitsLoss</a>. If not provided, all classes are treated equally.</dt><dd><ul>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">multilabel_weights:</span> <span class="pre">0.1,0.2,0.3</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--multilabel-weights</span> <span class="pre">0.1,0.2,0.3</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">None</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>imbalance_class_weights</strong>: Used to specify a manual rescaling weight given to each class in a single-label multi-class classification task. It is used in imbalanced label use cases. It is feed into torch.nn.CrossEntropyLoss. Each field represents a weight for a class. Suppose there are 3 classes. The imbalance_class_weights is set to <cite>0.1,0.2,0.3</cite>. Class 0 will have weight of 0.1, class 1 will have weight of 0.2 and class 2 will have weight of 0.3. If not provided, all classes are treated equally.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">imbalance_class_weights: 0.1,0.2,0.3</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--imbalance-class-weights 0.1,0.2,0.3</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">None</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">imbalance_class_weights:</span> <span class="pre">0.1,0.2,0.3</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--imbalance-class-weights</span> <span class="pre">0.1,0.2,0.3</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">None</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>save_prediction_path</strong>: Path to save prediction results. This is used in node/edge classification/regression inference.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">save_prediction_path: /data/infer-output/predictions/</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--save-prediction-path /data/infer-output/predictions/</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">save_prediction_path:</span> <span class="pre">/data/infer-output/predictions/</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--save-prediction-path</span> <span class="pre">/data/infer-output/predictions/</span></code></p></li>
 <li><p>Default value: If not provided, it will be the same as save_embed_path.</p></li>
 </ul>
 </dd>
@@ -557,8 +557,8 @@
 <ul class="simple">
 <li><dl class="simple">
 <dt><strong>target_ntype</strong>: (<strong>Required</strong>) The node type for prediction.</dt><dd><ul>
-<li><p>Yaml: <code class="docutils literal notranslate">target_ntype: movie</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--target-ntype movie</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">target_ntype:</span> <span class="pre">movie</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--target-ntype</span> <span class="pre">movie</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -570,15 +570,15 @@
 <h3>Edge Classification/Regression Specific<a class="headerlink" href="#edge-classification-regression-specific" title="Permalink to this heading">#</a></h3>
 <ul>
 <li><dl>
-<dt><strong>target_etype</strong>: (<strong>Required</strong>) The list of canonical edge types that will be added as a training target in edge classification/regression tasks, for example <code class="docutils literal notranslate">--train-etype query,clicks,asin</code> or <code class="docutils literal notranslate">--train-etype query,clicks,asin query,search,asin</code>. A canonical edge type should be formatted as <cite>src_node_type,relation_type,dst_node_type</cite>. Currently, GraphStorm only supports single task edge classification/regression, i.e., it only accepts one canonical edge type.</dt><dd><ul>
+<dt><strong>target_etype</strong>: (<strong>Required</strong>) The list of canonical edge types that will be added as a training target in edge classification/regression tasks, for example <code class="docutils literal notranslate"><span class="pre">--train-etype</span> <span class="pre">query,clicks,asin</span></code> or <code class="docutils literal notranslate"><span class="pre">--train-etype</span> <span class="pre">query,clicks,asin</span> <span class="pre">query,search,asin</span></code>. A canonical edge type should be formatted as <cite>src_node_type,relation_type,dst_node_type</cite>. Currently, GraphStorm only supports single task edge classification/regression, i.e., it only accepts one canonical edge type.</dt><dd><ul>
 <li><dl>
-<dt>Yaml: <code class="docutils literal notranslate">target_etype:</code></dt><dd><div class="line-block">
-<div class="line"><code class="docutils literal notranslate">- query,clicks,asin</code></div>
+<dt>Yaml: <code class="docutils literal notranslate"><span class="pre">target_etype:</span></code></dt><dd><div class="line-block">
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">query,clicks,asin</span></code></div>
 </div>
 </dd>
 </dl>
 </li>
-<li><p>Argument: <code class="docutils literal notranslate">--target-etype query,clicks,asin</code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--target-etype</span> <span class="pre">query,clicks,asin</span></code></p></li>
 <li><p>Default value: This parameter must be provided by user.</p></li>
 </ul>
 </dd>
@@ -586,43 +586,43 @@
 </li>
 <li><dl class="simple">
 <dt><strong>remove_target_edge_type</strong>: When set to true, GraphStorm removes target_etype in message passing, i.e., any edge with target_etype will not be sampled during training and inference.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">remove_target_edge_type: false</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--remove-target-edge-type false</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">true</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">remove_target_edge_type:</span> <span class="pre">false</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--remove-target-edge-type</span> <span class="pre">false</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">true</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl>
-<dt><strong>reverse_edge_types_map</strong>: A list of reverse edge type info. Each edge type is in the following format: <cite>head,relation,reverse_relation,tail</cite>. For example: <cite>[“query,adds,rev-adds,asin”, “query,clicks,rev-clicks,asin”]</cite>. For edge classification/regression tasks, if <strong>remove_target_edge_type</strong> is set true and <strong>reverse_edge_type_map</strong> is provided, GraphStorm will remove both <strong>target_etype</strong> and the corresponding reverse edge type(s) in message passing. In certain cases, any edge with <strong>target_etype</strong> or reverse <strong>target_etype</strong> will not be sampled during training and inference. For link prediction tasks, if <strong>exclude_training_targets</strong> is set to <code class="docutils literal notranslate">true</code> and <strong>reverse_edge_type_map</strong> is provided, GraphStorm will remove both target edges with <strong>train_etype</strong> and the corresponding reverse edges with the reverse edge types of <strong>train_etype</strong> in message passing. In contrast to edge classification/regression tasks, for link prediction tasks, GraphStorm only excludes specific edges instead of all edges with <strong>target_etype</strong> or reverse <strong>target_etype</strong> in message passing.</dt><dd><ul>
+<dt><strong>reverse_edge_types_map</strong>: A list of reverse edge type info. Each edge type is in the following format: <cite>head,relation,reverse_relation,tail</cite>. For example: <cite>[“query,adds,rev-adds,asin”, “query,clicks,rev-clicks,asin”]</cite>. For edge classification/regression tasks, if <strong>remove_target_edge_type</strong> is set true and <strong>reverse_edge_type_map</strong> is provided, GraphStorm will remove both <strong>target_etype</strong> and the corresponding reverse edge type(s) in message passing. In certain cases, any edge with <strong>target_etype</strong> or reverse <strong>target_etype</strong> will not be sampled during training and inference. For link prediction tasks, if <strong>exclude_training_targets</strong> is set to <code class="docutils literal notranslate"><span class="pre">true</span></code> and <strong>reverse_edge_type_map</strong> is provided, GraphStorm will remove both target edges with <strong>train_etype</strong> and the corresponding reverse edges with the reverse edge types of <strong>train_etype</strong> in message passing. In contrast to edge classification/regression tasks, for link prediction tasks, GraphStorm only excludes specific edges instead of all edges with <strong>target_etype</strong> or reverse <strong>target_etype</strong> in message passing.</dt><dd><ul>
 <li><dl>
-<dt>Yaml: <code class="docutils literal notranslate">reverse_edge_types_map:</code></dt><dd><div class="line-block">
-<div class="line"><code class="docutils literal notranslate">- query,adds,rev-adds,asin</code></div>
-<div class="line"><code class="docutils literal notranslate">- query,clicks,rev-clicks,asin</code></div>
+<dt>Yaml: <code class="docutils literal notranslate"><span class="pre">reverse_edge_types_map:</span></code></dt><dd><div class="line-block">
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">query,adds,rev-adds,asin</span></code></div>
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">query,clicks,rev-clicks,asin</span></code></div>
 </div>
 </dd>
 </dl>
 </li>
-<li><p>Argument: <code class="docutils literal notranslate">--reverse-edge-types-map query,adds,rev-adds,asin query,clicks,rev-clicks,asin</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">None</code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--reverse-edge-types-map</span> <span class="pre">query,adds,rev-adds,asin</span> <span class="pre">query,clicks,rev-clicks,asin</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">None</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>decoder_type</strong>: Type of edge classification or regression decoder. Built-in decoders include <code class="docutils literal notranslate">DenseBiDecoder</code> and <code class="docutils literal notranslate">MLPDecoder</code>. <code class="docutils literal notranslate">DenseBiDecoder</code> implements the bi-linear decoder used in GCMC. <code class="docutils literal notranslate">MLPEdgeDecoder</code> simply applies Multilayer Perceptron layers for prediction.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">decoder-type: DenseBiDecoder</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--decoder-type MLPDecoder</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">DenseBiDecoder</code></p></li>
+<dt><strong>decoder_type</strong>: Type of edge classification or regression decoder. Built-in decoders include <code class="docutils literal notranslate"><span class="pre">DenseBiDecoder</span></code> and <code class="docutils literal notranslate"><span class="pre">MLPDecoder</span></code>. <code class="docutils literal notranslate"><span class="pre">DenseBiDecoder</span></code> implements the bi-linear decoder used in GCMC. <code class="docutils literal notranslate"><span class="pre">MLPEdgeDecoder</span></code> simply applies Multilayer Perceptron layers for prediction.</dt><dd><ul class="simple">
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">decoder-type:</span> <span class="pre">DenseBiDecoder</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--decoder-type</span> <span class="pre">MLPDecoder</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">DenseBiDecoder</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>num_decoder_basis</strong>: The number of basis for DenseBiDecoder in edge prediction task.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">num_decoder_basis: 2</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-decoder-basis 2</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">2</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_decoder_basis:</span> <span class="pre">2</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-decoder-basis</span> <span class="pre">2</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">2</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -635,15 +635,15 @@
 <li><dl>
 <dt><strong>train_etype</strong>: The list of canonical edge type that will be added as training target with the target edge type(s). If not provided, all edge types will be used as training target. A canonical edge type should be formatted as <cite>src_node_type,relation_type,dst_node_type</cite>.</dt><dd><ul>
 <li><dl>
-<dt>Yaml: <code class="docutils literal notranslate">train_etype:</code></dt><dd><div class="line-block">
-<div class="line"><code class="docutils literal notranslate">- query,clicks,asin</code></div>
-<div class="line"><code class="docutils literal notranslate">- query,adds,asin</code></div>
+<dt>Yaml: <code class="docutils literal notranslate"><span class="pre">train_etype:</span></code></dt><dd><div class="line-block">
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">query,clicks,asin</span></code></div>
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">query,adds,asin</span></code></div>
 </div>
 </dd>
 </dl>
 </li>
-<li><p>Argument: <code class="docutils literal notranslate">--train-etype query,clicks,asin query,adds,asin</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">None</code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--train-etype</span> <span class="pre">query,clicks,asin</span> <span class="pre">query,adds,asin</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">None</span></code></p></li>
 </ul>
 </dd>
 </dl>
@@ -651,87 +651,87 @@
 <li><dl>
 <dt><strong>eval_etype</strong>: The list of canonical edge type that will be added as evaluation target with the target edge type(s). If not provided, all edge types will be used as evaluation target. In some link prediction use cases, users want to train a model using all edges of a graph but only do link prediction on specific edge type(s) for downstream applications. In certain cases, they only care about the model performance on specific edge types.</dt><dd><ul>
 <li><dl>
-<dt>Yaml: <code class="docutils literal notranslate">eval_etype:</code></dt><dd><div class="line-block">
-<div class="line"><code class="docutils literal notranslate">- query,clicks,asin</code></div>
-<div class="line"><code class="docutils literal notranslate">- query,adds,asin</code></div>
+<dt>Yaml: <code class="docutils literal notranslate"><span class="pre">eval_etype:</span></code></dt><dd><div class="line-block">
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">query,clicks,asin</span></code></div>
+<div class="line"><code class="docutils literal notranslate"><span class="pre">-</span> <span class="pre">query,adds,asin</span></code></div>
 </div>
 </dd>
 </dl>
 </li>
-<li><p>Argument: <code class="docutils literal notranslate">--eval-etype query,clicks,asin query,adds,asin</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">None</code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--eval-etype</span> <span class="pre">query,clicks,asin</span> <span class="pre">query,adds,asin</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">None</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>exclude_training_targets</strong>: If it is set to <code class="docutils literal notranslate">true</code>, GraphStorm removes the training targets from the GNN computation graph. If true, <strong>reverse_edge_types_map</strong> <strong>MUST</strong> be provided.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">exclude_training_targets: false</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--exclude-training-targets false</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">true</code></p></li>
+<dt><strong>exclude_training_targets</strong>: If it is set to <code class="docutils literal notranslate"><span class="pre">true</span></code>, GraphStorm removes the training targets from the GNN computation graph. If true, <strong>reverse_edge_types_map</strong> <strong>MUST</strong> be provided.</dt><dd><ul class="simple">
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">exclude_training_targets:</span> <span class="pre">false</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--exclude-training-targets</span> <span class="pre">false</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">true</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>train_negative_sampler</strong>: The negative sampler used for link prediction training. Built-in samplers include <code class="docutils literal notranslate">uniform</code>, <code class="docutils literal notranslate">joint</code>, <code class="docutils literal notranslate">localuniform</code>, <code class="docutils literal notranslate">all_etype_uniform</code> and <code class="docutils literal notranslate">all_etype_joint</code>.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">train_negative_sampler: uniform</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--train-negative-sampler joint</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">uniform</code></p></li>
+<dt><strong>train_negative_sampler</strong>: The negative sampler used for link prediction training. Built-in samplers include <code class="docutils literal notranslate"><span class="pre">uniform</span></code>, <code class="docutils literal notranslate"><span class="pre">joint</span></code>, <code class="docutils literal notranslate"><span class="pre">localuniform</span></code>, <code class="docutils literal notranslate"><span class="pre">all_etype_uniform</span></code> and <code class="docutils literal notranslate"><span class="pre">all_etype_joint</span></code>.</dt><dd><ul class="simple">
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">train_negative_sampler:</span> <span class="pre">uniform</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--train-negative-sampler</span> <span class="pre">joint</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">uniform</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>eval_negative_sampler</strong>: The negative sampler used for link prediction testing and evaluation. Built-in samplers include <code class="docutils literal notranslate">uniform</code>, <code class="docutils literal notranslate">joint</code>, <code class="docutils literal notranslate">localuniform</code>, <code class="docutils literal notranslate">all_etype_uniform</code> and <code class="docutils literal notranslate">all_etype_joint</code>.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">eval_negative_sampler: uniform</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--eval-negative-sampler joint</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">joint</code></p></li>
+<dt><strong>eval_negative_sampler</strong>: The negative sampler used for link prediction testing and evaluation. Built-in samplers include <code class="docutils literal notranslate"><span class="pre">uniform</span></code>, <code class="docutils literal notranslate"><span class="pre">joint</span></code>, <code class="docutils literal notranslate"><span class="pre">localuniform</span></code>, <code class="docutils literal notranslate"><span class="pre">all_etype_uniform</span></code> and <code class="docutils literal notranslate"><span class="pre">all_etype_joint</span></code>.</dt><dd><ul class="simple">
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">eval_negative_sampler:</span> <span class="pre">uniform</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--eval-negative-sampler</span> <span class="pre">joint</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">joint</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>num_negative_edges</strong>: Number of negative edges sampled for each positive edge during training.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">num_negative_edges: 32</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-negative-edges 32</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">16</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_negative_edges:</span> <span class="pre">32</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-negative-edges</span> <span class="pre">32</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">16</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
 <dt><strong>num_negative_edges_eval</strong>: Number of negative edges sampled for each positive edge in the validation and test set.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">num_negative_edges_eval: 1000</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--num-negative-edges-eval 1000</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">1000</code></p></li>
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_negative_edges_eval:</span> <span class="pre">1000</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-negative-edges-eval</span> <span class="pre">1000</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">1000</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>lp_decoder_type</strong>: Set the decoder type for loss function in Link Prediction tasks. Currently GraphStorm support  <code class="docutils literal notranslate">dot_product</code> and <code class="docutils literal notranslate">DistMult</code>.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">lp_decoder_type: dot_product</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--lp-decoder-type dot_product</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">dot_product</code></p></li>
+<dt><strong>lp_decoder_type</strong>: Set the decoder type for loss function in Link Prediction tasks. Currently GraphStorm support  <code class="docutils literal notranslate"><span class="pre">dot_product</span></code> and <code class="docutils literal notranslate"><span class="pre">DistMult</span></code>.</dt><dd><ul class="simple">
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">lp_decoder_type:</span> <span class="pre">dot_product</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--lp-decoder-type</span> <span class="pre">dot_product</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">dot_product</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>gamma</strong>: Gamma for <code class="docutils literal notranslate">DistMult</code>. The margin value in the score function.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">gamma: 10.0</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--gamma 10.0</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">12.0</code></p></li>
+<dt><strong>gamma</strong>: Gamma for <code class="docutils literal notranslate"><span class="pre">DistMult</span></code>. The margin value in the score function.</dt><dd><ul class="simple">
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">gamma:</span> <span class="pre">10.0</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--gamma</span> <span class="pre">10.0</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">12.0</span></code></p></li>
 </ul>
 </dd>
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>lp_loss_func</strong>: Link prediction loss function. Builtin loss functions include <code class="docutils literal notranslate">cross_entropy</code> and <code class="docutils literal notranslate">logsigmoid</code>.</dt><dd><ul class="simple">
-<li><p>Yaml: <code class="docutils literal notranslate">lp_loss_func: cross_entropy</code></p></li>
-<li><p>Argument: <code class="docutils literal notranslate">--lp-loss-func logsigmoid</code></p></li>
-<li><p>Default value: <code class="docutils literal notranslate">cross_entropy</code></p></li>
+<dt><strong>lp_loss_func</strong>: Link prediction loss function. Builtin loss functions include <code class="docutils literal notranslate"><span class="pre">cross_entropy</span></code> and <code class="docutils literal notranslate"><span class="pre">logsigmoid</span></code>.</dt><dd><ul class="simple">
+<li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">lp_loss_func:</span> <span class="pre">cross_entropy</span></code></p></li>
+<li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--lp-loss-func</span> <span class="pre">logsigmoid</span></code></p></li>
+<li><p>Default value: <code class="docutils literal notranslate"><span class="pre">cross_entropy</span></code></p></li>
 </ul>
 </dd>
 </dl>
