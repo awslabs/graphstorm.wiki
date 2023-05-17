@@ -424,7 +424,7 @@ edge_mapping.pt
 <span class="w">        </span>--node-feat-name<span class="w"> </span>paper:feat<span class="w"> </span>author:feat<span class="w"> </span>subject:feat
 </pre></div>
 </div>
-<p>Similar to the <a class="reference internal" href="quick-start.html#quick-start-standalone"><span class="std std-ref">Quick-Start</span></a> tutorial, users can launch the inference script on their own data. Below is the customized scripts for predicting the classes of nodes in the test set of the ACM graph.</p>
+<p>Similar to the <a class="reference internal" href="tutorials-quick-start#quick-start-standalone"><span class="std std-ref">Quick-Start</span></a> tutorial, users can launch the inference script on their own data. Below is the customized scripts for predicting the classes of nodes in the test set of the ACM graph.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>graphstorm.run.gs_node_classification<span class="w"> </span><span class="se">\</span>
 <span class="w">           </span>--inference<span class="w"> </span><span class="se">\</span>
 <span class="w">           </span>--workspace<span class="w"> </span>/tmp<span class="w"> </span><span class="se">\</span>
