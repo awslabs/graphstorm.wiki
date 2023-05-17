@@ -21,7 +21,7 @@
 <h2>Modifications required for customer models<a class="headerlink" href="#modifications-required-for-customer-models" title="Permalink to this heading">#</a></h2>
 <section id="step-1-convert-your-graph-data-into-required-format">
 <span id="step-1"></span><h3>Step 1: Convert your graph data into required format<a class="headerlink" href="#step-1-convert-your-graph-data-into-required-format" title="Permalink to this heading">#</a></h3>
-<p>Users can follow the <a class="reference internal" href="../tutorials/own-data.html#use-own-data"><span class="std std-ref">User Your Own Graph Data</span></a> tutorial to prepare your graph data for GraphStorm.</p>
+<p>Users can follow the <a class="reference internal" href="tutorials-own-data#use-own-data"><span class="std std-ref">User Your Own Graph Data</span></a> tutorial to prepare your graph data for GraphStorm.</p>
 </section>
 <section id="step-2-modify-your-gnn-model-to-use-the-graphstorm-apis">
 <span id="step-2"></span><h3>Step 2: Modify your GNN model to use the GraphStorm APIs<a class="headerlink" href="#step-2-modify-your-gnn-model-to-use-the-graphstorm-apis" title="Permalink to this heading">#</a></h3>
