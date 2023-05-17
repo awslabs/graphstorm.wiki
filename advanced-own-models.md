@@ -250,7 +250,7 @@
 </section>
 <section id="step-6-setup-graphstorm-configuration-yaml-file">
 <h3>Step 6. Setup GraphStorm configuration YAML file<a class="headerlink" href="#step-6-setup-graphstorm-configuration-yaml-file" title="Permalink to this heading">#</a></h3>
-<p>GraphStorm has a set of parameters that control the various perspectives of the model training and inference process. You can find the details of these parameters in the GraphStorm <a class="reference internal" href="../configuration/configuration-run.html#configurations-run"><span class="std std-ref">Training and Inference Configurations</span></a>. These parameters could be either passed as input arguments or set in a YAML format file. Below is an example of the YAML file.</p>
+<p>GraphStorm has a set of parameters that control the various perspectives of the model training and inference process. You can find the details of these parameters in the GraphStorm <a class="reference internal" href="configuration-configuration-run#configurations-run"><span class="std std-ref">Training and Inference Configurations</span></a>. These parameters could be either passed as input arguments or set in a YAML format file. Below is an example of the YAML file.</p>
 <div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nn">---</span>
 <span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1.0</span>
 <span class="nt">gsf</span><span class="p">:</span>
