@@ -42,7 +42,7 @@
 </pre></div>
 </div>
 <p>The original HGT model implement uses full-graph training and inference mode. Its <code class="docutils literal notranslate"><span class="pre">forward()</span></code> function takes a DGL graph, <code class="docutils literal notranslate"><span class="pre">G</span></code>, and the to-be predicted node type, <code class="docutils literal notranslate"><span class="pre">out_key</span></code>, as input arguments.</p>
-<p>As the <a class="reference internal" href="#use-own-models-prerequisites-2"><span class="std std-ref">Prerequisites</span></a> required, we first revise this model to use mini-batch training and inference mode as shown below.</p>
+<p>As the <a class="reference internal" href="#modify-you-gnn-models-to-use-mini-batch-training-inference"><span class="std std-ref">Prerequisites</span></a> required, we first revise this model to use mini-batch training and inference mode as shown below.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">HGT_mb</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">):</span>
     <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">......</span><span class="p">)</span>
         <span class="nb">super</span><span class="p">(</span><span class="n">HGT_mb</span><span class="p">,</span> <span class="bp">self</span><span class="p">)</span><span class="o">.</span><span class="fm">__init__</span><span class="p">()</span>
@@ -135,7 +135,7 @@
     <span class="n">gs</span><span class="o">.</span><span class="n">initialize</span><span class="p">(</span><span class="n">ip_config</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">ip_config</span><span class="p">,</span> <span class="n">backend</span><span class="o">=</span><span class="s2">&quot;gloo&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>the <code class="docutils literal notranslate"><span class="pre">ip_config</span></code> argument specifies a ip configuration file, which contains the IP addresses of machines in a GraphStorm distributed cluster. You can find its description at the <a class="reference internal" href="../tutorials/quick-start.html#launch-training"><span class="std std-ref">Launch Training</span></a> section of the <a class="reference internal" href="../tutorials/quick-start.html#quick-start-standalone"><span class="std std-ref">Quick Start Tutorial</span></a>.</p>
+<p>the <code class="docutils literal notranslate"><span class="pre">ip_config</span></code> argument specifies a ip configuration file, which contains the IP addresses of machines in a GraphStorm distributed cluster. You can find its description at the <a class="reference internal" href="tutorials-quick-start#launch-training"><span class="std std-ref">Launch Training</span></a> section of the <a class="reference internal" href="tutorials-quick-start#quick-start-standalone"><span class="std std-ref">Quick Start Tutorial</span></a>.</p>
 </section>
 <section id="replace-dgl-dataloader-with-the-graphstorm-s-dataset-and-dataloader">
 <h4>Replace DGL DataLoader with the GraphStorm’s dataset and dataloader<a class="headerlink" href="#replace-dgl-dataloader-with-the-graphstorm-s-dataset-and-dataloader" title="Permalink to this heading">#</a></h4>
