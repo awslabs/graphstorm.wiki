@@ -65,7 +65,7 @@
 <h2>Partition a Graph<a class="headerlink" href="#partition-a-graph" title="Permalink to this heading">#</a></h2>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>All commands below should be run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="../install/env-setup.html#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare your environment.</p>
+<p>All commands below should be run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="install-env-setup#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare your environment.</p>
 </div>
 <p>Now we can download and process the OGBN-MAG data with the command below.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>/graphstorm/tools/gen_mag_dataset.py<span class="w"> </span>--savepath<span class="w"> </span>/data/ogbn-mag-lp/<span class="w"> </span>--edge_pct<span class="w"> </span><span class="m">0</span>.2
