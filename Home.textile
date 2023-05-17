@@ -13,7 +13,7 @@
 <p>For beginners, please first start with the <a class="reference internal" href="install-env-setup#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a>. This tutorial covers how to set up a Docker environment and build a GraphStorm Docker image, which serves as the Standalone running environment for GraphStorm. We are working on supporting more running environments for GraphStorm.</p>
 <p>Once successfully set up the GraphStorm Docker running environment,</p>
 <ul class="simple">
-<li><p>follow the <a class="reference internal" href="tutorials/quick-start.html#quick-start-standalone"><span class="std std-ref">GraphStorm Standalone Mode Quick-Start Tutorial</span></a> to run examples using GraphStorm built-in data and models, hence getting familiar with GraphStorm’s usage of training and inference.</p></li>
+<li><p>follow the <a class="reference internal" href="tutorials-quick-start#quick-start-standalone"><span class="std std-ref">GraphStorm Standalone Mode Quick-Start Tutorial</span></a> to run examples using GraphStorm built-in data and models, hence getting familiar with GraphStorm’s usage of training and inference.</p></li>
 <li><p>follow the <a class="reference internal" href="tutorials/own-data.html#use-own-data"><span class="std std-ref">Use Your Own Graph Data Tutorial</span></a> to prepare your own graph data for using GraphStorm.</p></li>
 <li><p>read the <a class="reference internal" href="configuration/configuration-run.html#configurations-run"><span class="std std-ref">GraphStorm Training and Inference Configurations</span></a> to learn the various configurations provided by GraphStorm that can help to achieve the best performance.</p></li>
 </ul>
