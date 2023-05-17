@@ -14,7 +14,7 @@
 </section>
 <section id="learn-how-to-run-graphstorm-in-a-docker-environment">
 <span id="use-own-models-prerequisites-3"></span><h3>Learn how to run GraphStorm in a Docker environment<a class="headerlink" href="#learn-how-to-run-graphstorm-in-a-docker-environment" title="Permalink to this heading">#</a></h3>
-<p>Currently GraphStorm runs on Docker environment. The rest of the tutorial assumes execution within the GraphStorm Docker container. Please refer to the first two sections in the <a class="reference internal" href="../install/env-setup.html#setup"><span class="std std-ref">Environment Setup</span></a> to learn how to run GraphStorm in a Docker environment, and set up your environment.</p>
+<p>Currently GraphStorm runs on Docker environment. The rest of the tutorial assumes execution within the GraphStorm Docker container. Please refer to the first two sections in the <a class="reference internal" href="install-env-setup#setup"><span class="std std-ref">Environment Setup</span></a> to learn how to run GraphStorm in a Docker environment, and set up your environment.</p>
 </section>
 </section>
 <section id="modifications-required-for-customer-models">
