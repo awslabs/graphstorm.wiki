@@ -1,5 +1,3 @@
-        <article role="main">
-          <section id="environment-setup">
 <span id="setup"></span><h1>Environment Setup<a class="headerlink" href="#environment-setup" title="Permalink to this heading">#</a></h1>
 <p>For a quick and easy setup, GraphStorm can be installed as a pip package.</p>
 <p>However, configuring an GraphStorm environment is non-trivial. Users need to install dependencies and configure distributed PyTorch running environments. For this reason, we recommend that our users setup Docker as the base running environment to use GraphStorm.</p>
@@ -56,6 +54,3 @@ bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_oss4local.sh
 </pre></div>
 </div>
 </section>
-</section>
-
-        </article>
