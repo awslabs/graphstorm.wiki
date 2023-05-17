@@ -38,6 +38,3 @@
 Join us on <a class="reference external" href="https://github.com/awslabs/graphstorm">GitHub</a>.</p>
 </section>
 </section>
-
-        </article>
-      </div>
