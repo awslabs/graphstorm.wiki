@@ -5,7 +5,7 @@
   <p class="caption" role="heading"><span class="caption-text">Get Started</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="install-env-setup">Environment Setup</a></li>
-<li class="toctree-l1"><a class="reference internal" href="tutorials/quick-start.html">Standalone Mode Quick Start Tutorial</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tutorials-quick-start">Standalone Mode Quick Start Tutorial</a></li>
 <li class="toctree-l1"><a class="reference internal" href="tutorials/own-data.html">Use Your Own Data Tutorial</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="configuration/index.html">GraphStorm Configurations</a></i></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="configuration/configuration-gconstruction.html">Graph Construction</a></li>
