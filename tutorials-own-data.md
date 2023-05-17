@@ -212,14 +212,14 @@ config.json
 </div>
 <p>Based on the original ACM dataset, this example builds a simple heterogenous graph that contains three types of nodes and six types of edges as shown in the diagram below.</p>
 <figure class="align-center">
-<img alt="../_images/ACM_schema.png" src="../_images/ACM_schema.png" />
+<img alt="ACM_schema.png" src="https://github.com/awslabs/graphstorm/blob/main/tutorial/ACM_schema.png" />
 </figure>
 </section>
 <section id="input-raw-node-edge-data-files">
 <span id="raw-data-files"></span><h4>Input raw node/edge data files<a class="headerlink" href="#input-raw-node-edge-data-files" title="Permalink to this heading">#</a></h4>
 <p>The raw node and edge data files are both in a parquet format, whose contents are demonstrated as the diagram below.</p>
 <figure class="align-center">
-<img alt="../_images/ACM_raw_parquet.png" src="../_images/ACM_raw_parquet.png" />
+<img alt="ACM_raw_parquet.png" src="https://github.com/awslabs/graphstorm/blob/main/tutorial/ACM_raw_parquet.png" />
 </figure>
 <p>In this example, only the <code class="docutils literal notranslate"><span class="pre">paper</span></code> nodes have labels and the task is node classification. So, in the JSON file, the <code class="docutils literal notranslate"><span class="pre">paper</span></code> node has the <code class="docutils literal notranslate"><span class="pre">labels</span></code> field, and the <code class="docutils literal notranslate"><span class="pre">task_type</span></code> is specified as <code class="docutils literal notranslate"><span class="pre">classification</span></code>. Correspondingly, in the paper node parquet file, there is a column, <code class="docutils literal notranslate"><span class="pre">label</span></code>, stores the label values. All edge types do not have features associated. Therefore, we only have two columns in these parquet files for edges, the <code class="docutils literal notranslate"><span class="pre">source_id</span></code> and the <code class="docutils literal notranslate"><span class="pre">dest_id</span></code>.</p>
 <p>The configuration JSON file along with these node and edge parquet files are the required inputs of the GraphStorm’s construction tool. Then we can use the tool to create the partition graph data with the following command.</p>
@@ -299,10 +299,10 @@ edge_mapping.pt
 </div>
 <p>The below image show how the built DGL ACM data looks like.</p>
 <figure class="align-center">
-<img alt="../_images/ACM_graph_schema.png" src="../_images/ACM_graph_schema.png" />
+<img alt="ACM_graph_schema.png" src="https://github.com/awslabs/graphstorm/blob/main/tutorial/ACM_graph_schema.png" />
 </figure>
 <figure class="align-center">
-<img alt="../_images/ACM_LabelAndMask.png" src="../_images/ACM_LabelAndMask.png" />
+<img alt="ACM_LabelAndMask.png" src="https://github.com/awslabs/graphstorm/blob/main/tutorial/ACM_LabelAndMask.png" />
 </figure>
 </section>
 <section id="partition-the-dgl-acm-graph-for-node-classification">
