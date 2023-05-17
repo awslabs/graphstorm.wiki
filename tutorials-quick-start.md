@@ -1,5 +1,3 @@
-        <article role="main">
-          <section id="standalone-mode-quick-start-tutorial">
 <span id="quick-start-standalone"></span><h1>Standalone Mode Quick Start Tutorial<a class="headerlink" href="#standalone-mode-quick-start-tutorial" title="Permalink to this heading">#</a></h1>
 <p>GraphStorm provides a set of tools, which can help users to use built-in datasets as examples to quickly learn the general steps of using GraphStorm.</p>
 <p>GraphStorm is designed for easy-to-use GML models, particularly the graph neural network (GNN) models. Users only need to perform three operations:</p>
@@ -117,5 +115,3 @@ edge_mapping.pt
 </div>
 </section>
 </section>
-
-        </article>
