@@ -318,7 +318,7 @@
 <span class="s2">                           --node-feat-name paper:feat-author:feat-subject:feat&quot;</span>
 </pre></div>
 </div>
-<p>The argument value of <code class="docutils literal notranslate"><span class="pre">--part-config</span></code> is the JSON file coming from the <a class="reference internal" href="../tutorials/own-data.html#output-graph-construction"><span class="std std-ref">outputs</span></a> of the <a class="reference internal" href="#step-1-convert-your-graph-data-into-required-format"><span class="std std-ref">Step 1</span></a>.</p>
+<p>The argument value of <code class="docutils literal notranslate"><span class="pre">--part-config</span></code> is the JSON file coming from the <a class="reference internal" href="tutorials-own-data#output-graph-construction"><span class="std std-ref">outputs</span></a> of the <a class="reference internal" href="#step-1-convert-your-graph-data-into-required-format"><span class="std std-ref">Step 1</span></a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>To try this runnable example, please follow the <a class="reference external" href="https://github.com/awslabs/graphstorm/tree/main/examples/customized_models/HGT">GraphStorm examples readme</a>.</p>
