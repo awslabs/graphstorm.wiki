@@ -25,7 +25,7 @@
 <p>First run the below command.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>/graphstorm/tools/partition_graph.py<span class="w"> </span>--dataset<span class="w"> </span>ogbn-arxiv<span class="w"> </span><span class="se">\</span>
 <span class="w">                                             </span>--filepath<span class="w"> </span>/tmp/ogbn-arxiv-nc/<span class="w"> </span><span class="se">\</span>
-<span class="w">                                             </span>--num_parts<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
+<span class="w">                                             </span>--num-parts<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
 <span class="w">                                             </span>--output<span class="w"> </span>/tmp/ogbn_arxiv_nc_1p
 </pre></div>
 </div>
