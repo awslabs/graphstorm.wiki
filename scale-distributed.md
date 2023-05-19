@@ -38,7 +38,7 @@
 <h3>Collect the IP list<a class="headerlink" href="#collect-the-ip-list" title="Permalink to this heading">#</a></h3>
 <p>The GraphStorm Docker containers use SSH on port <code class="docutils literal notranslate"><span class="pre">2222</span></code> to communicate with each other. Users need to collect all IP addresses of the three instances and put them into a text file, e.g., <code class="docutils literal notranslate"><span class="pre">/data/ip_list.txt</span></code>, which is like:</p>
 <figure class="align-center">
-<img alt="../_images/distributed_ips.png" src="../_images/distributed_ips.png" />
+<img alt="distributed_ips.png" src="https://github.com/awslabs/graphstorm/blob/main/tutorial/distributed_ips.png" />
 </figure>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -83,9 +83,28 @@
 </pre></div>
 </div>
 <p>After this command completes successfully, the partitioned OGBN-MAG graph is stored in the <code class="docutils literal notranslate"><span class="pre">/data/ogbn_mag_lp_3p</span></code> folder whose structure is like the diagram below. Because the <code class="docutils literal notranslate"><span class="pre">/data/</span></code> folder is a shared filesystem, all instances in the cluster can access these files.</p>
-<figure class="align-center">
-<img alt="../_images/3partitions-files.png" src="../_images/3partitions-files.png" />
-</figure>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>/data/ogbn_mag_lp_3p
+ogbn-mag.json
+node_mapping.pt
+edge_mapping.pt
+<span class="p">|</span>-<span class="w"> </span>part0
+<span class="w">    </span>edge_feat.dgl
+<span class="w">    </span>graph.dgl
+<span class="w">    </span>node_feat.dgl
+<span class="p">|</span>-<span class="w"> </span>part1
+<span class="w">    </span>edge_feat.dgl
+<span class="w">    </span>graph.dgl
+<span class="w">    </span>node_feat.dgl
+<span class="p">|</span>-<span class="w"> </span>part2
+<span class="w">    </span>edge_feat.dgl
+<span class="w">    </span>graph.dgl
+<span class="w">    </span>node_feat.dgl
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The two mapping files, <code class="docutils literal notranslate"><span class="pre">node_mapping.pt</span></code> and <code class="docutils literal notranslate"><span class="pre">edge_mapping.pt</span></code>, are used to record the mapping between the ogriginal node and edge ids in the raw data files and the ids of nodes and edges in the constructed graph. They are important for mapping the training and inference outputs. Therefore, DO NOT move or delete them.</p>
+</div>
 </section>
 <section id="launch-training-on-one-container">
 <h2>Launch Training on One Container<a class="headerlink" href="#launch-training-on-one-container" title="Permalink to this heading">#</a></h2>
