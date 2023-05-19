@@ -315,9 +315,9 @@ edge_mapping.pt
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>/graphstorm/tools/partition_graph.py<span class="w"> </span><span class="se">\</span>
 <span class="w">        </span>--dataset<span class="w"> </span>acm<span class="se">\</span>
 <span class="w">        </span>--filepath<span class="w"> </span>/tmp/acm_dgl<span class="w"> </span><span class="se">\</span>
-<span class="w">        </span>--num_parts<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
-<span class="w">        </span>--predict_ntype<span class="w"> </span>paper<span class="w"> </span><span class="se">\</span>
-<span class="w">        </span>--nlabel_field<span class="w"> </span>paper:label<span class="w"> </span><span class="se">\</span>
+<span class="w">        </span>--num-parts<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
+<span class="w">        </span>--target-ntype<span class="w"> </span>paper<span class="w"> </span><span class="se">\</span>
+<span class="w">        </span>--nlabel-field<span class="w"> </span>paper:label<span class="w"> </span><span class="se">\</span>
 <span class="w">        </span>--output<span class="w"> </span>/tmp/acm_nc
 </pre></div>
 </div>
