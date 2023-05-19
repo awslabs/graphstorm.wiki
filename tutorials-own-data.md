@@ -247,7 +247,10 @@ edge_mapping.pt
 <p>Because the above command specifies the <code class="docutils literal notranslate"><span class="pre">--num-parts</span></code> to be <code class="docutils literal notranslate"><span class="pre">1</span></code>, there is only one partition created, which is saved in the <code class="docutils literal notranslate"><span class="pre">part0</span></code> folder. These files become the inputs of GraphStorm’s launch scripts.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Because the parquet format has some limitations, such as only supporting 2 billion elements in a column, etc, we suggest users to use HDF5 format for very large dataset.</p>
+<ul class="simple">
+<li><p>Because the parquet format has some limitations, such as only supporting 2 billion elements in a column, etc, we suggest users to use HDF5 format for very large dataset.</p></li>
+<li><p>The two mapping files, <code class="docutils literal notranslate"><span class="pre">node_mapping.pt</span></code> and <code class="docutils literal notranslate"><span class="pre">edge_mapping.pt</span></code>, are used to record the mapping between the ogriginal node and edge ids in the raw data files and the ids of nodes and edges in the constructed graph. They are important for mapping the training and inference outputs. Therefore, DO NOT move or delete them.</p></li>
+</ul>
 </div>
 </section>
 </section>
