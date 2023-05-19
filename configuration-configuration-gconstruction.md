@@ -55,7 +55,7 @@
 </section>
 <section id="input-formats">
 <span id="input-format"></span><h3>Input formats<a class="headerlink" href="#input-formats" title="Permalink to this heading">#</a></h3>
-<p>Currently, the graph construction pipeline supports two input formats: <code class="docutils literal notranslate"><span class="pre">Parquet</span></code>, <code class="docutils literal notranslate"><span class="pre">HDF5</span></code>, and <code class="docutils literal notranslate"><span class="pre">JSON</span></code>.</p>
+<p>Currently, the graph construction pipeline supports three input formats: <code class="docutils literal notranslate"><span class="pre">Parquet</span></code>, <code class="docutils literal notranslate"><span class="pre">HDF5</span></code>, and <code class="docutils literal notranslate"><span class="pre">JSON</span></code>.</p>
 <p>For the Parquet format, each column defines a node/edge feature, label or node/edge IDs. For multi-dimensional features, currently the pipeline requires the features to be stored as a list of vectors. The pipeline will reconstruct multi-dimensional features and store them in a matrix.</p>
 <p>The HDF5 format is similar as the parquet format, but have larger capacity. Therefore suggest to use HDF5 format if users’ data is large.</p>
 <p>For JSON format, each line of the JSON file is a JSON object. The JSON object can only have one level. The value of each field can only be primitive values, such as integers, strings and floating points, or a list of integers or floating points.</p>
