@@ -71,14 +71,14 @@
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>/graphstorm/tools/gen_mag_dataset.py<span class="w"> </span>--savepath<span class="w"> </span>/data/ogbn-mag-lp/<span class="w"> </span>--edge_pct<span class="w"> </span><span class="m">0</span>.2
 </pre></div>
 </div>
-<p>Because we use three GraphStorm instances in the cluster for model training, this command splits the MAG data into three partitions by specifying the <strong>–num_parts</strong> argument to <code class="docutils literal notranslate"><span class="pre">3</span></code>.</p>
+<p>Because we use three GraphStorm instances in the cluster for model training, this command splits the MAG data into three partitions by specifying the <strong>–num-parts</strong> argument to <code class="docutils literal notranslate"><span class="pre">3</span></code>.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>/graphstorm/tools/partition_graph_lp.py<span class="w"> </span>--dataset<span class="w"> </span>ogbn-mag<span class="w"> </span><span class="se">\</span>
 <span class="w">                                                </span>--filepath<span class="w"> </span>/data/ogbn-mag-lp/<span class="w"> </span><span class="se">\</span>
-<span class="w">                                                </span>--num_parts<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="se">\</span>
-<span class="w">                                                </span>--balance_train<span class="w"> </span><span class="se">\</span>
-<span class="w">                                                </span>--balance_edges<span class="w"> </span><span class="se">\</span>
-<span class="w">                                                </span>--num_trainers_per_machine<span class="w"> </span><span class="m">4</span><span class="w"> </span><span class="se">\</span>
-<span class="w">                                                </span>--target_etypes<span class="w"> </span>author,writes,paper<span class="w"> </span><span class="se">\</span>
+<span class="w">                                                </span>--num-parts<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="se">\</span>
+<span class="w">                                                </span>--balance-train<span class="w"> </span><span class="se">\</span>
+<span class="w">                                                </span>--balance-edges<span class="w"> </span><span class="se">\</span>
+<span class="w">                                                </span>--num-trainers-per-machine<span class="w"> </span><span class="m">4</span><span class="w"> </span><span class="se">\</span>
+<span class="w">                                                </span>--target-etypes<span class="w"> </span>author,writes,paper<span class="w"> </span><span class="se">\</span>
 <span class="w">                                                </span>--output<span class="w"> </span>/data/ogbn_mag_lp_3p
 </pre></div>
 </div>
@@ -149,10 +149,10 @@ edge_mapping.pt
 <p>Run the below command to download and partition the OGBN-Papers100M data for a node classification task, which will predict the category of a paper. Because the ogbn-papers100M is one of GraphStorm’s built-in datasets, we do not specify some arguments, such as <code class="docutils literal notranslate"><span class="pre">target_ntype</span></code>, <code class="docutils literal notranslate"><span class="pre">nlabel_field</span></code>, and <code class="docutils literal notranslate"><span class="pre">ntask_type</span></code>, which have been automatically handled by GraphStorm’s <a class="reference external" href="https://github.com/awslabs/graphstorm/blob/main/python/graphstorm/data/ogbn_datasets.py">ogbn_datasets.py</a>.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>/graphstorm/tools/partition_graph.py<span class="w"> </span>--dataset<span class="w"> </span>ogbn-papers100M<span class="w"> </span><span class="se">\</span>
 <span class="w">                                            </span>--filepath<span class="w"> </span>/data<span class="w"> </span><span class="se">\</span>
-<span class="w">                                            </span>--num_parts<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="se">\</span>
-<span class="w">                                            </span>--train_pct<span class="w"> </span><span class="m">0</span>.1<span class="w"> </span><span class="se">\</span>
-<span class="w">                                            </span>--balance_train<span class="w"> </span><span class="se">\</span>
-<span class="w">                                            </span>--balance_edges<span class="w"> </span><span class="se">\</span>
+<span class="w">                                            </span>--num-parts<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="se">\</span>
+<span class="w">                                            </span>--train-pct<span class="w"> </span><span class="m">0</span>.1<span class="w"> </span><span class="se">\</span>
+<span class="w">                                            </span>--balance-train<span class="w"> </span><span class="se">\</span>
+<span class="w">                                            </span>--balance-edges<span class="w"> </span><span class="se">\</span>
 <span class="w">                                            </span>--output<span class="w"> </span>/data/ogbn_papers100M_3p<span class="w"> </span><span class="se">\</span>
 </pre></div>
 </div>
