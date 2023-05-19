@@ -330,8 +330,6 @@ edge_mapping.pt
 <h2>Step 2: Modify the YAML configuration file to include your own data’s information<a class="headerlink" href="#step-2-modify-the-yaml-configuration-file-to-include-your-own-data-s-information" title="Permalink to this heading">#</a></h2>
 <p>It is common that users will copy and reuse GraphStorm’s built-in scripts and yaml files to run training/inference on their own graph data, but forget to change the contents of yaml files to match their own data. Below are some parameters that users need to double check and make changes accordingly.</p>
 <ul class="simple">
-<li><p><strong>part_config</strong>: please change value of this parameter to where you store the partitioned graph’s JSON , e.g. the <code class="docutils literal notranslate"><span class="pre">/tmp/acm_nc/acm.json</span></code>. It is better to use an absolute path to avoid path mis-match.</p></li>
-<li><p><strong>ip_config</strong>: please make sure the <code class="docutils literal notranslate"><span class="pre">ip_list.txt</span></code> created and the path of the <code class="docutils literal notranslate"><span class="pre">ip_list.txt</span></code> file is correct.</p></li>
 <li><p><strong>node_feat_name</strong>: if some types of nodes have features, please make sure to specify these feature names in either the YAML file or use an argument in the launch command. Otherwise, GraphStorm will ignore any features the nodes might have, hence only using learnable embeddings as their features.</p></li>
 </ul>
 <p>For <cite>Classification/Regression</cite> tasks:</p>
