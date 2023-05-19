@@ -233,14 +233,26 @@
 </div>
 <p>You can add a coefficient, like the <code class="docutils literal notranslate"><span class="pre">alpha_l2norm</span></code>, to control the influence of the regularization.</p>
 </section>
-<section id="step-5-add-local-rank-as-an-argument-of-the-python-main-function">
-<h3>Step 5. Add <code class="docutils literal notranslate"><span class="pre">local_rank</span></code> as an argument of the Python main function<a class="headerlink" href="#step-5-add-local-rank-as-an-argument-of-the-python-main-function" title="Permalink to this heading">#</a></h3>
-<p>Because GraphStorm relys on PyTorch’s distributed framework, which requires an argument, <code class="docutils literal notranslate"><span class="pre">local_rank</span></code>, in PyTorch’s launch script. GraphStorm’s built-in launch scripts have this argument configured already. But for customized models, it is required to add <code class="docutils literal notranslate"><span class="pre">local_rank</span></code> as an argument of the Python main function although this argument is not used anywhere in the customized model. A sample code is shown below.</p>
+<section id="step-5-add-a-few-additional-arguments-for-the-python-main-function">
+<h3>Step 5. Add a few additional arguments for the Python main function<a class="headerlink" href="#step-5-add-a-few-additional-arguments-for-the-python-main-function" title="Permalink to this heading">#</a></h3>
+<p>Because GraphStorm relys on a few arguments to launch training and inference command, including: <code class="docutils literal notranslate"><span class="pre">part-config</span></code>, <code class="docutils literal notranslate"><span class="pre">ip-config</span></code>, <code class="docutils literal notranslate"><span class="pre">verbose</span></code>, and <code class="docutils literal notranslate"><span class="pre">local_rank</span></code>. GraphStorm’s built-in launch scripts have this argument configured already. But for customized models, it is required to add them as arguments of the Python main function although these arguments are not used anywhere in the customized model. A sample code is shown below.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s1">&#39;__main__&#39;</span><span class="p">:</span>
     <span class="n">argparser</span> <span class="o">=</span> <span class="n">argparse</span><span class="o">.</span><span class="n">ArgumentParser</span><span class="p">(</span><span class="s2">&quot;Training HGT model with the GraphStorm Framework&quot;</span><span class="p">)</span>
     <span class="o">......</span>
+    <span class="n">argparser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span><span class="s2">&quot;--part-config&quot;</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span> <span class="n">required</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The partition config file. </span><span class="se">\</span>
+<span class="s2">                                For customized models, MUST have this argument!!&quot;</span><span class="p">)</span>
+    <span class="n">argparser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span><span class="s2">&quot;--ip-config&quot;</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="nb">str</span><span class="p">,</span> <span class="n">required</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The IP config file for the cluster. </span><span class="se">\</span>
+<span class="s2">                                For customized models, MUST have this argument!!&quot;</span><span class="p">)</span>
+    <span class="n">argparser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span><span class="s2">&quot;--verbose&quot;</span><span class="p">,</span>
+                        <span class="nb">type</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="ow">in</span> <span class="p">[</span><span class="s1">&#39;true&#39;</span><span class="p">,</span> <span class="s1">&#39;1&#39;</span><span class="p">]),</span>
+                        <span class="n">default</span><span class="o">=</span><span class="n">argparse</span><span class="o">.</span><span class="n">SUPPRESS</span><span class="p">,</span>
+                        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Print more information. </span><span class="se">\</span>
+<span class="s2">                                For customized models, MUST have this argument!!&quot;</span><span class="p">)</span>
     <span class="n">argparser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span><span class="s2">&quot;--local_rank&quot;</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="nb">int</span><span class="p">,</span>
-                        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The rank of the trainer. MUST have this argument!!&quot;</span><span class="p">)</span>
+                        <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The rank of the trainer. </span><span class="se">\</span>
+<span class="s2">                                For customized models, MUST have this argument!!&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 <div class="admonition note">
