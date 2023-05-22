@@ -14,22 +14,22 @@
 <p>Once successfully set up the GraphStorm Docker running environment,</p>
 <ul class="simple">
 <li><p>follow the <a class="reference internal" href="tutorials-quick-start#quick-start-standalone"><span class="std std-ref">GraphStorm Standalone Mode Quick-Start Tutorial</span></a> to run examples using GraphStorm built-in data and models, hence getting familiar with GraphStorm’s usage of training and inference.</p></li>
-<li><p>follow the <a class="reference internal" href="tutorials/own-data.html#use-own-data"><span class="std std-ref">Use Your Own Graph Data Tutorial</span></a> to prepare your own graph data for using GraphStorm.</p></li>
-<li><p>read the <a class="reference internal" href="configuration/configuration-run.html#configurations-run"><span class="std std-ref">GraphStorm Training and Inference Configurations</span></a> to learn the various configurations provided by GraphStorm that can help to achieve the best performance.</p></li>
+<li><p>follow the <a class="reference internal" href="tutorials/own-data#use-own-data"><span class="std std-ref">Use Your Own Graph Data Tutorial</span></a> to prepare your own graph data for using GraphStorm.</p></li>
+<li><p>read the <a class="reference internal" href="configuration/configuration-run#configurations-run"><span class="std std-ref">GraphStorm Training and Inference Configurations</span></a> to learn the various configurations provided by GraphStorm that can help to achieve the best performance.</p></li>
 </ul>
 </section>
 <section id="scale-to-giant-graphs">
 <h2>Scale to Giant Graphs<a class="headerlink" href="#scale-to-giant-graphs" title="Permalink to this heading">#</a></h2>
 <p>For experienced users who wish to train and run infernece on very large graphs,</p>
 <ul class="simple">
-<li><p>follow the <a class="reference internal" href="scale/distributed.html#distributed-cluster"><span class="std std-ref">Use GraphStorm in a Distributed Cluster</span></a> tutorial to use GraphStorm in the Distributed mode.</p></li>
+<li><p>follow the <a class="reference internal" href="scale-distributed#distributed-cluster"><span class="std std-ref">Use GraphStorm in a Distributed Cluster</span></a> tutorial to use GraphStorm in the Distributed mode.</p></li>
 </ul>
 </section>
 <section id="avanced-topics">
 <h2>Avanced Topics<a class="headerlink" href="#avanced-topics" title="Permalink to this heading">#</a></h2>
 <p>For users who want to use their own GML models in GraphStorm,</p>
 <ul class="simple">
-<li><p>follow the <a class="reference internal" href="advanced/own-models.html#use-own-models"><span class="std std-ref">Use Your Own GNN Models</span></a> tutorial to learn the programming interfaces and the steps of how to modify users’ own models.</p></li>
+<li><p>follow the <a class="reference internal" href="advanced-own-models#use-own-models"><span class="std std-ref">Use Your Own GNN Models</span></a> tutorial to learn the programming interfaces and the steps of how to modify users’ own models.</p></li>
 </ul>
 </section>
 <section id="contribution">
