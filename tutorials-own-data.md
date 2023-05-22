@@ -18,7 +18,7 @@
 </ul>
 <section id="option-1-required-raw-data-format">
 <span id="option-1"></span><h3>Option 1: Required raw data format<a class="headerlink" href="#option-1-required-raw-data-format" title="Permalink to this heading">#</a></h3>
-<p>GraphStorm provides a graph construction tool to generate input files for using the training/inference commands. The detailed information about the raw data format can be found in the <a class="reference internal" href="../configuration/configuration-gconstruction.html#configurations-gconstruction"><span class="std std-ref">Graph Construction Configurations</span></a>.</p>
+<p>GraphStorm provides a graph construction tool to generate input files for using the training/inference commands. The detailed information about the raw data format can be found in the <a class="reference internal" href="configuration-configuration-gconstruction#configurations-gconstruction"><span class="std std-ref">Graph Construction Configurations</span></a>.</p>
 <p>In general, the graph construction tool needs three sets of files as inputs.</p>
 <ul class="simple">
 <li><p>A configuration JSON file, which describes the graph structure, i.e. nodes and edges, the tasks to perform, the node features, and data file paths.</p></li>
@@ -52,7 +52,7 @@ config.json
 </div>
 <section id="the-input-configuration-json">
 <span id="input-config"></span><h4>The input configuration JSON<a class="headerlink" href="#the-input-configuration-json" title="Permalink to this heading">#</a></h4>
-<p>GraphStorm’s graph construction tool relies on the configuration JSON to provide graph information. Explanations of the format of the configuration JSON contents could be found in the <a class="reference internal" href="../configuration/configuration-gconstruction.html#gconstruction-json"><span class="std std-ref">GraphStorm Graph Configuration JSON</span></a>. Below show the contents of the examplary ACM config.json file.</p>
+<p>GraphStorm’s graph construction tool relies on the configuration JSON to provide graph information. Explanations of the format of the configuration JSON contents could be found in the <a class="reference internal" href="configuration-configuration-gconstruction#gconstruction-json"><span class="std std-ref">GraphStorm Graph Configuration JSON</span></a>. Below show the contents of the examplary ACM config.json file.</p>
 <div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
 <span class="w">    </span><span class="nt">&quot;nodes&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">        </span><span class="p">{</span>
@@ -322,7 +322,7 @@ edge_mapping.pt
 </pre></div>
 </div>
 <p>Outputs of the command are under the <code class="docutils literal notranslate"><span class="pre">/tmp/acm_nc/</span></code> folder with the same contents as the <a class="reference internal" href="#option-1"><span class="std std-ref">Option 1</span></a>.</p>
-<p>Please refer to <a class="reference internal" href="../configuration/configuration-partition.html#configurations-partition"><span class="std std-ref">Graph Partition Configurations</span></a> to find more details of the arguments of the two partition tools.</p>
+<p>Please refer to <a class="reference internal" href="configuration-configuration-partition#configurations-partition"><span class="std std-ref">Graph Partition Configurations</span></a> to find more details of the arguments of the two partition tools.</p>
 </section>
 </section>
 </section>
@@ -351,7 +351,7 @@ edge_mapping.pt
 <li><p><strong>eval_etype</strong>: it is highly recommended that you set this value to be the same as the value of <code class="docutils literal notranslate"><span class="pre">train_etype</span></code>, so that the evaluation metric can truly demonstrate the performance of models.</p></li>
 </ul>
 <p>Besides these parameters, it is also important for you to use the correct format to configure node/edge types in the YAML files. For example, in an edge-related task, you should provide a canonical edge type, e.g. <strong>user,write,paper</strong> (no white spaces in this string), for edge types, rather than the edge name only, e.g. the <strong>write</strong>.</p>
-<p>For more detailed information of these parameters, please refer to the <a class="reference internal" href="../configuration/configuration-run.html#configurations-run"><span class="std std-ref">GraphStorm Training and Inference Configurations</span></a> page.</p>
+<p>For more detailed information of these parameters, please refer to the <a class="reference internal" href="configuration-configuration-run#configurations-run"><span class="std std-ref">GraphStorm Training and Inference Configurations</span></a> page.</p>
 <section id="an-example-acm-yaml-file-for-node-classification">
 <h3>An example ACM  YAML file for node classification<a class="headerlink" href="#an-example-acm-yaml-file-for-node-classification" title="Permalink to this heading">#</a></h3>
 <p>Below is an example YAML configuration file for the ACM data, which sets to use GraphStorm’s built-in RGCN model for node classification on the <code class="docutils literal notranslate"><span class="pre">paper</span></code> nodes. The YAML file can also be found at the <a class="reference external" href="https://github.com/awslabs/graphstorm/blob/main/examples/use_your_own_data/acm_nc.yaml">/graphstorm/examples/use_your_own_data/acm_nc.yaml</a>.</p>
