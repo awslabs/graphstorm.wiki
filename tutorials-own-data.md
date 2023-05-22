@@ -321,7 +321,7 @@ edge_mapping.pt
 <span class="w">        </span>--output<span class="w"> </span>/tmp/acm_nc
 </pre></div>
 </div>
-<p>Outputs of the command are under the <code class="docutils literal notranslate"><span class="pre">/tmp/acm_nc/</span></code> folder with the same contents as the <a class="reference internal" href="#option-1"><span class="std std-ref">Option 1</span></a>.</p>
+<p>Outputs of the command are under the <code class="docutils literal notranslate"><span class="pre">/tmp/acm_nc/</span></code> folder with the same contents as the <a class="reference internal" href="#option-1-required-raw-data-format"><span class="std std-ref">Option 1</span></a>.</p>
 <p>Please refer to <a class="reference internal" href="configuration-configuration-partition#configurations-partition"><span class="std std-ref">Graph Partition Configurations</span></a> to find more details of the arguments of the two partition tools.</p>
 </section>
 </section>
