@@ -95,7 +95,7 @@ edge_mapping.pt
 </div>
 <p>This inference command predicts the classes of nodes in the testing set and saves the results, a Pytorch tensor file named “<strong>predict-0.pt</strong>”, into the <code class="docutils literal notranslate"><span class="pre">/tmp/ogbn-arxiv-nc/predictions/</span></code> folder.</p>
 <p><strong>That is it!</strong> You have learnt how to use GraphStorm in three steps.</p>
-<p>Next users can check the <a class="reference internal" href="own-data.html#use-own-data"><span class="std std-ref">Use Your Own Graph Data</span></a> tutorial to prepare your own graph data for using GraphStorm.</p>
+<p>Next users can check the <a class="reference internal" href="own-data#use-own-data"><span class="std std-ref">Use Your Own Graph Data</span></a> tutorial to prepare your own graph data for using GraphStorm.</p>
 </section>
 <section id="clean-up">
 <h2>Clean Up<a class="headerlink" href="#clean-up" title="Permalink to this heading">#</a></h2>
