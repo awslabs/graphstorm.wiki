@@ -15,7 +15,7 @@
 <ul class="simple">
 <li><p>follow the <a class="reference internal" href="tutorials-quick-start#quick-start-standalone"><span class="std std-ref">GraphStorm Standalone Mode Quick-Start Tutorial</span></a> to run examples using GraphStorm built-in data and models, hence getting familiar with GraphStorm’s usage of training and inference.</p></li>
 <li><p>follow the <a class="reference internal" href="tutorials-own-data#use-own-data"><span class="std std-ref">Use Your Own Graph Data Tutorial</span></a> to prepare your own graph data for using GraphStorm.</p></li>
-<li><p>read the <a class="reference internal" href="configuration-configurations-run#configurations-run"><span class="std std-ref">GraphStorm Training and Inference Configurations</span></a> to learn the various configurations provided by GraphStorm that can help to achieve the best performance.</p></li>
+<li><p>read the <a class="reference internal" href="configuration-configuration-run#configurations-run"><span class="std std-ref">GraphStorm Training and Inference Configurations</span></a> to learn the various configurations provided by GraphStorm that can help to achieve the best performance.</p></li>
 </ul>
 </section>
 <section id="scale-to-giant-graphs">
