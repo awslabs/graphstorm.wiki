@@ -41,7 +41,7 @@ bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_oss4local.sh
 <h2>Create a GraphStorm Container<a class="headerlink" href="#create-a-graphstorm-container" title="Permalink to this heading">#</a></h2>
 <p>First, you need to create a GraphStorm container based on the Docker image built in the previous step.</p>
 <p>Run the following command:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>nvidia-docker<span class="w"> </span>run<span class="w"> </span>--network<span class="o">=</span>host<span class="w"> </span>-v<span class="w"> </span>/dev/shm:/dev/shm/<span class="w"> </span>-d<span class="w"> </span>--name<span class="w"> </span><span class="nb">test</span><span class="w"> </span>graphstomr:local
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>nvidia-docker<span class="w"> </span>run<span class="w"> </span>--network<span class="o">=</span>host<span class="w"> </span>-v<span class="w"> </span>/dev/shm:/dev/shm/<span class="w"> </span>-d<span class="w"> </span>--name<span class="w"> </span><span class="nb">test</span><span class="w"> </span>graphstorm:local
 </pre></div>
 </div>
 <p>This command will create a GraphStorm contained, named <code class="docutils literal notranslate"><span class="pre">test</span></code> and run the container as a daemon.</p>
