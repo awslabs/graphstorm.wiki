@@ -54,3 +54,6 @@ bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_oss4local.sh
 </pre></div>
 </div>
 </section>
+<section id="setup-graphstorm-with-pip-package">
+<h2>2. Setup GraphStorm with pip Package<a class="headerlink" href="#setup-graphstorm-with-pip-package" title="Permalink to this heading">#</a></h2>
+</section>
