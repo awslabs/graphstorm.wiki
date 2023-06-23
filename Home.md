@@ -26,7 +26,7 @@
 </ul>
 </section>
 <section id="avanced-topics">
-<h2>Avanced Topics<a class="headerlink" href="#avanced-topics" title="Permalink to this heading">#</a></h2>
+<h2>Advanced Topics<a class="headerlink" href="#avanced-topics" title="Permalink to this heading">#</a></h2>
 <p>For users who want to use their own GML models in GraphStorm,</p>
 <ul class="simple">
 <li><p>follow the <a class="reference internal" href="advanced-own-models#use-own-models"><span class="std std-ref">Use Your Own GNN Models</span></a> tutorial to learn the programming interfaces and the steps of how to modify users’ own models.</p></li>
