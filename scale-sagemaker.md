@@ -103,7 +103,7 @@ aws<span class="w"> </span>s3<span class="w"> </span>cp<span class="w"> </span>/
 </section>
 <section id="launch-training">
 <h4>Launch training<a class="headerlink" href="#launch-training" title="Permalink to this heading">#</a></h4>
-<p>Launching GraphStorm training on SageMaker is similar as launching in the <a class="reference internal" href="../tutorials/quick-start.html#quick-start-standalone"><span class="std std-ref">Standalone mode</span></a> and <a class="reference internal" href="distributed.html#distributed-cluster"><span class="std std-ref">the Distributed mode</span></a>, except for three diffences:</p>
+<p>Launching GraphStorm training on SageMaker is similar as launching in the <a class="reference internal" href="tutorials-quick-start#quick-start-standalone"><span class="std std-ref">Standalone mode</span></a> and <a class="reference internal" href="scale-distributed"><span class="std std-ref">the Distributed mode</span></a>, except for three diffences:</p>
 <ul class="simple">
 <li><p>The launch commands are located in the <code class="docutils literal notranslate"><span class="pre">graphstorm/sagemaker</span></code> folder, and</p></li>
 <li><p>Users need to provide AWS service-related information in the command.</p></li>
