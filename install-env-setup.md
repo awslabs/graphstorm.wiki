@@ -29,7 +29,7 @@ bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_oss4local.sh
 </div>
 <p>There are three arguments of the <code class="docutils literal notranslate"><span class="pre">build_docker_oss4local.sh</span></code>:</p>
 <ol class="arabic simple">
-<li><p><strong>path-to-graphstorm</strong> (<strong>required</strong>), is the absolute path of the “graphstorm” folder, where you clone and download the GraphStorm source code. For example, the path could be <code class="docutils literal notranslate"><span class="pre">/code/graphstorm</span></code>.</p></li>
+<li><p><strong>path-to-graphstorm</strong> (<strong>required</strong>), is the absolute path of the “graphstorm” folder, where you cloneed the GraphStorm source code. For example, the path could be <code class="docutils literal notranslate"><span class="pre">/code/graphstorm</span></code>.</p></li>
 <li><p><strong>docker-name</strong> (optional), is the assigned name of the to be built Docker image. Default is <code class="docutils literal notranslate"><span class="pre">graphstorm</span></code>.</p></li>
 <li><p><strong>docker-tag</strong> (optional), is the assigned tag name of the to be built docker image. Default is <code class="docutils literal notranslate"><span class="pre">local</span></code>.</p></li>
 </ol>
@@ -107,7 +107,7 @@ cat<span class="w"> </span>~/.ssh/id_rsa.pub<span class="w"> </span>&gt;&gt;<spa
 </section>
 <section id="clone-graphstorm-toolkits-optional">
 <h3>Clone GraphStorm Toolkits (Optional)<a class="headerlink" href="#clone-graphstorm-toolkits-optional" title="Permalink to this heading">#</a></h3>
-<p>GraphStorm provides a set of toolkits, including scripts, tools, and examples, which can facilitate the use of GraphStrom.</p>
+<p>GraphStorm provides a set of toolkits, including scripts, tools, and examples, which can facilitate the use of GraphStorm.</p>
 <ul class="simple">
 <li><p><strong>graphstorm/training_scripts/</strong> and <strong>graphstorm/inference_scripts/</strong> include examplar configuration yaml files that used in GraphStorm documentations and tutorials.</p></li>
 <li><p><strong>graphstorm/examples</strong> includes Python code for customized models and customized data preparation.</p></li>
