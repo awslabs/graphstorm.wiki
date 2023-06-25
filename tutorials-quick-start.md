@@ -19,6 +19,7 @@
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>All commands below should be run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="install-env-setup#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare your environment.</p>
+<p>If you <a class="reference internal" href="install-env-setup#2-setup-graphstorm-with-pip-packages"><span class="std std-ref">set up the GraphStorm environment with pip Packages</span></a>, please replace all occurrences of “2222” in the argument <code class="docutils literal notranslate"><span class="pre">--ssh-port</span></code> with <strong>22</strong>, and clone GraphStorm toolkits.</p>
 </div>
 <section id="download-and-partition-ogb-arxiv-data">
 <h2>Download  and Partition OGB-arxiv Data<a class="headerlink" href="#download-and-partition-ogb-arxiv-data" title="Permalink to this heading">#</a></h2>
