@@ -23,13 +23,15 @@
 <p>For experienced users who wish to train and run infernece on very large graphs,</p>
 <ul class="simple">
 <li><p>follow the <a class="reference internal" href="scale-distributed#distributed-cluster"><span class="std std-ref">Use GraphStorm in a Distributed Cluster</span></a> tutorial to use GraphStorm in the Distributed mode.</p></li>
+<li><p>follow the <a class="reference internal" href="scale-distributed#distributed-sagemaker"><span class="std std-ref">Use GraphStorm on SageMaker</span></a> tutorial to use GraphStorm in the Distribute mode based on Amazon SageMaker.</p></li>
 </ul>
 </section>
-<section id="avanced-topics">
-<h2>Advanced Topics<a class="headerlink" href="#avanced-topics" title="Permalink to this heading">#</a></h2>
+<section id="advanced-topics">
+<h2>Advanced Topics<a class="headerlink" href="#advanced-topics" title="Permalink to this heading">#</a></h2>
 <p>For users who want to use their own GML models in GraphStorm,</p>
 <ul class="simple">
 <li><p>follow the <a class="reference internal" href="advanced-own-models#use-own-models"><span class="std std-ref">Use Your Own GNN Models</span></a> tutorial to learn the programming interfaces and the steps of how to modify users’ own models.</p></li>
+<li><p>For users who want to use text as node features, follow the <a class="reference internal" href="advanced-own-models#language-models"><span class="std std-ref">Use Text as Node Features</span></a> tutorial to learn how to leverage BERT models to use text as node features in GraphStorm.</p></li>
 </ul>
 </section>
 <section id="contribution">
