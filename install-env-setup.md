@@ -46,7 +46,7 @@ bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_oss4local.sh
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>nvidia-docker<span class="w"> </span>run<span class="w"> </span>--network<span class="o">=</span>host<span class="w"> </span>-v<span class="w"> </span>/dev/shm:/dev/shm/<span class="w"> </span>-d<span class="w"> </span>--name<span class="w"> </span><span class="nb">test</span><span class="w"> </span>graphstorm:local
 </pre></div>
 </div>
-<p>This command will create a GraphStorm contained, named <code class="docutils literal notranslate"><span class="pre">test</span></code> and run the container as a daemon.</p>
+<p>This command will create a GraphStorm container, named <code class="docutils literal notranslate"><span class="pre">test</span></code> and run the container as a daemon.</p>
 <p>Then connect to the container by running the following command:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>docker<span class="w"> </span>container<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>-it<span class="w"> </span><span class="nb">test</span><span class="w"> </span>/bin/bash
 </pre></div>
