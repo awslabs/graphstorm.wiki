@@ -23,7 +23,7 @@
 <p>For experienced users who wish to train and run infernece on very large graphs,</p>
 <ul class="simple">
 <li><p>follow the <a class="reference internal" href="scale-distributed#distributed-cluster"><span class="std std-ref">Use GraphStorm in a Distributed Cluster</span></a> tutorial to use GraphStorm in the Distributed mode.</p></li>
-<li><p>follow the <a class="reference internal" href="scale-distributed#distributed-sagemaker"><span class="std std-ref">Use GraphStorm on SageMaker</span></a> tutorial to use GraphStorm in the Distribute mode based on Amazon SageMaker.</p></li>
+<li><p>follow the <a class="reference internal" href="distributed-sagemaker"><span class="std std-ref">Use GraphStorm on SageMaker</span></a> tutorial to use GraphStorm in the Distribute mode based on Amazon SageMaker.</p></li>
 </ul>
 </section>
 <section id="advanced-topics">
