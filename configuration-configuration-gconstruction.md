@@ -2,19 +2,19 @@
 <section id="construct-graph-py-arguments">
 <h2><a class="reference external" href="https://github.com/awslabs/graphstorm/blob/main/python/graphstorm/gconstruct/construct_graph.py">construct_graph.py</a> arguments<a class="headerlink" href="#construct-graph-py-arguments" title="Permalink to this heading">#</a></h2>
 <ul class="simple">
-<li><p><strong>–conf-file</strong>: (<strong>Required</strong>) the path of the configuration JSON file.</p></li>
-<li><p><strong>–num-processes</strong>: the number of processes to process the data simulteneously. Default is 1. Increase this number can speed up data processing.</p></li>
-<li><p><strong>–num-processes-for-nodes</strong>: the number of processes to process node data simulteneously. Increase this number can speed up node data processing.</p></li>
-<li><p><strong>–num-processes-for-edges</strong>: the number of processes to process edge data simulteneously. Increase this number can speed up edge data processing.</p></li>
-<li><p><strong>–output-dir</strong>: (<strong>Required</strong>) the path of the output data files.</p></li>
-<li><p><strong>–graph-name</strong>: (<strong>Required</strong>) the name assigned for the graph.</p></li>
-<li><p><strong>–remap-node_id</strong>: boolean value to decide whether to rename node IDs or not. Default is true.</p></li>
-<li><p><strong>–add-reverse-edges</strong>: boolean value to decide whether to add reverse edges for the given graph. Default is true.</p></li>
-<li><p><strong>–output-format</strong>: the format of constructed graph, options are <code class="docutils literal notranslate"><span class="pre">DGL</span></code> and <code class="docutils literal notranslate"><span class="pre">DistDGL</span></code>. Default is <code class="docutils literal notranslate"><span class="pre">DistDGL</span></code>. The output format is explained in the <a class="reference internal" href="#output"><span class="std std-ref">Output</span></a> section below.</p></li>
-<li><p><strong>–num-parts</strong>: the number of partitions of the constructed graph. This is only valid if the output format is <code class="docutils literal notranslate"><span class="pre">DistDGL</span></code>.</p></li>
-<li><p><strong>–skip-nonexist-edges</strong>: boolean value to decide whether skip edges whose endpoint nodes don’t exist. Default is true.</p></li>
-<li><p><strong>–ext-mem-workspace</strong>: the directory where the tool can store data during graph construction. Suggest to use high-speed SSD as the external memory workspace.</p></li>
-<li><p><strong>–ext-mem-feat-size</strong>: the minimal number of feature dimensions that features can be stored in external memory. Default is 64.</p></li>
+<li><p><strong>--conf-file</strong>: (<strong>Required</strong>) the path of the configuration JSON file.</p></li>
+<li><p><strong>--num-processes</strong>: the number of processes to process the data simulteneously. Default is 1. Increase this number can speed up data processing.</p></li>
+<li><p><strong>--num-processes-for-nodes</strong>: the number of processes to process node data simulteneously. Increase this number can speed up node data processing.</p></li>
+<li><p><strong>--num-processes-for-edges</strong>: the number of processes to process edge data simulteneously. Increase this number can speed up edge data processing.</p></li>
+<li><p><strong>--output-dir</strong>: (<strong>Required</strong>) the path of the output data files.</p></li>
+<li><p><strong>--graph-name</strong>: (<strong>Required</strong>) the name assigned for the graph.</p></li>
+<li><p><strong>--remap-node_id</strong>: boolean value to decide whether to rename node IDs or not. Default is true.</p></li>
+<li><p><strong>--add-reverse-edges</strong>: boolean value to decide whether to add reverse edges for the given graph. Default is true.</p></li>
+<li><p><strong>--output-format</strong>: the format of constructed graph, options are <code class="docutils literal notranslate"><span class="pre">DGL</span></code> and <code class="docutils literal notranslate"><span class="pre">DistDGL</span></code>. Default is <code class="docutils literal notranslate"><span class="pre">DistDGL</span></code>. The output format is explained in the <a class="reference internal" href="#output"><span class="std std-ref">Output</span></a> section below.</p></li>
+<li><p><strong>--num-parts</strong>: the number of partitions of the constructed graph. This is only valid if the output format is <code class="docutils literal notranslate"><span class="pre">DistDGL</span></code>.</p></li>
+<li><p><strong>--skip-nonexist-edges</strong>: boolean value to decide whether skip edges whose endpoint nodes don’t exist. Default is true.</p></li>
+<li><p><strong>--ext-mem-workspace</strong>: the directory where the tool can store data during graph construction. Suggest to use high-speed SSD as the external memory workspace.</p></li>
+<li><p><strong>--ext-mem-feat-size</strong>: the minimal number of feature dimensions that features can be stored in external memory. Default is 64.</p></li>
 </ul>
 </section>
 <section id="configuration-json-explanations">
