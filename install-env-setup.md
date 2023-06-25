@@ -3,10 +3,9 @@
 <section id="setup-graphstorm-docker-environment">
 <h2>1. Setup GraphStorm Docker Environment<a class="headerlink" href="#setup-graphstorm-docker-environment" title="Permalink to this heading">#</a></h2>
 
-<section id="prerequisites">
-<h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Permalink to this heading">#</a></h2>
+<h3>Prerequisites<a class="headerlink" href="#prerequisites" title="Permalink to this heading">#</a></h3>
 <ol class="arabic simple">
-<li><p><strong>Docker</strong>: You need to install Docker in your environment as the <a class="reference external" href="https://docs.Docker.com/get-docker/">Docker documentation</a> suggests, and the <a class="reference external" href="https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html">Nvidia Container Toolkit</a>.</p></li>
+<li><p><strong>Docker</strong>: You need to install Docker in your environment as the <a class="reference external" href="https://docs.docker.com/get-docker/">Docker documentation</a> suggests, and the <a class="reference external" href="https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html">Nvidia Container Toolkit</a>.</p></li>
 </ol>
 <p>For example, in an AWS EC2 instance without Docker preinstalled, you can run the following commands to install Docker.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>sudo<span class="w"> </span>apt-get<span class="w"> </span>update
@@ -16,8 +15,9 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 </div>
 <p>If using AWS <cite>Deep Learning AMI GPU version</cite>, the Nvidia Container Toolkit has been preinstalled.</p>
 <ol class="arabic simple" start="2">
-<li><p><strong>GPU</strong>: The current version of GraphStorm requires <strong>at least one GPU</strong> installed in the instance.</p></li>
+<li><p><strong>GPU</strong>: The current version of GraphStorm requires <strong>at least one Nvidia GPU</strong> installed in the instance.</p></li>
 </ol>
+
 </section>
 <section id="build-a-graphstorm-docker-image-from-source-code">
 <span id="build-docker"></span><h2>Build a GraphStorm Docker image from source code<a class="headerlink" href="#build-a-graphstorm-docker-image-from-source-code" title="Permalink to this heading">#</a></h2>
