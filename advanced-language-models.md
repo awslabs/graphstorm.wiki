@@ -15,7 +15,7 @@
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>All commands below should be run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="install-env-setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare your environment.</p>
-<p>If you <a class="reference internal" href="../install/env-setup.html#setup-pip"><span class="std std-ref">set up the GraphStorm environment with pip Packages</span></a>, please replace all occurrences of “2222” in the argument <code class="docutils literal notranslate"><span class="pre">--ssh-port</span></code> with <strong>22</strong>, and clone GraphStorm toolkits.</p>
+<p>If you <a class="reference internal" href="install-env-setup#setup-graphstorm-with-pip-packages"><span class="std std-ref">set up the GraphStorm environment with pip Packages</span></a>, please replace all occurrences of “2222” in the argument <code class="docutils literal notranslate"><span class="pre">--ssh-port</span></code> with <strong>22</strong>, and clone GraphStorm toolkits.</p>
 </div>
 <section id="prepare-raw-data">
 <h2>Prepare Raw Data<a class="headerlink" href="#prepare-raw-data" title="Permalink to this heading">#</a></h2>
