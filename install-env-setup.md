@@ -1,6 +1,8 @@
 <span id="setup"></span><h1>Environment Setup<a class="headerlink" href="#environment-setup" title="Permalink to this heading">#</a></h1>
-<p>For a quick and easy setup, GraphStorm can be installed as a pip package.</p>
-<p>However, configuring an GraphStorm environment is non-trivial. Users need to install dependencies and configure distributed PyTorch running environments. For this reason, we recommend that our users setup Docker as the base running environment to use GraphStorm.</p>
+<p>GraphStorm can be installed as a pip package. However, configuring a GraphStorm environment in various Operation Systems is non-trivial, therefore, GraphStorm provides Docker-based running environment for easy deployment.</p>
+<section id="setup-graphstorm-docker-environment">
+<h2>1. Setup GraphStorm Docker Environment<a class="headerlink" href="#setup-graphstorm-docker-environment" title="Permalink to this heading">#</a></h2>
+
 <section id="prerequisites">
 <h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Permalink to this heading">#</a></h2>
 <ol class="arabic simple">
