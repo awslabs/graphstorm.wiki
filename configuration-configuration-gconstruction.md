@@ -1,6 +1,6 @@
 <span id="configurations-gconstruction"></span><h1>Graph Construction<a class="headerlink" href="#graph-construction" title="Permalink to this heading">#</a></h1>
 <section id="construct-graph-py-arguments">
-<h2><a class="reference external" href="https://github.com/zhjwy9343/graphstorm/blob/main/python/graphstorm/gconstruct/construct_graph.py">construct_graph.py</a> arguments<a class="headerlink" href="#construct-graph-py-arguments" title="Permalink to this heading">#</a></h2>
+<h2><a class="reference external" href="https://github.com/awslabs/graphstorm/blob/main/python/graphstorm/gconstruct/construct_graph.py">construct_graph.py</a> arguments<a class="headerlink" href="#construct-graph-py-arguments" title="Permalink to this heading">#</a></h2>
 <ul class="simple">
 <li><p><strong>–conf-file</strong>: (<strong>Required</strong>) the path of the configuration JSON file.</p></li>
 <li><p><strong>–num-processes</strong>: the number of processes to process the data simulteneously. Default is 1. Increase this number can speed up data processing.</p></li>
