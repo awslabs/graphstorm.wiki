@@ -5,7 +5,7 @@
 <li><p>Embed text contents with pre-trained LMs, and then use them as the input node features, without fine-tuning the LMs. Training speed in this mode is fast, and memory consumption will be lower. However, in some cases, pre-trained LMs may not fit to the graph data well, and fail to improve performance.</p></li>
 <li><p>Co-train both LMs and GML models in the same training loop. This will fine-tune the LMs to fit to graph data. In many cases this mode can improve performance, but co-train the LMs will consume much more memory, particularly GPU memory, and take much longer time to complete training loops.</p></li>
 </ul>
-<p>To use LMs in GraphStorm, users can follow the same procedure as the <a class="reference internal" href="../tutorials/own-data.html#use-own-data"><span class="std std-ref">Use Your Own Data</span></a> tutorial with some minor changes.</p>
+<p>To use LMs in GraphStorm, users can follow the same procedure as the <a class="reference internal" href="/tutorials-own-data#use-own-data"><span class="std std-ref">Use Your Own Data</span></a> tutorial with some minor changes.</p>
 <ul class="simple">
 <li><p>Step 1. Prepare raw data to include texts as node data;</p></li>
 <li><p>Step 2. Use GraphStorm graph construction tools to tokenize texts and set tokens as node features;</p></li>
