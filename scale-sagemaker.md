@@ -1,5 +1,3 @@
-        <article role="main">
-          <section id="use-graphstorm-on-sagemaker">
 <span id="distributed-sagemaker"></span><h1>Use GraphStorm on SageMaker<a class="headerlink" href="#use-graphstorm-on-sagemaker" title="Permalink to this heading">#</a></h1>
 <p>GraphStorm can run on Amazon Sagemaker to leverage SageMaker's ML DevOps capabilities.</p>
 <section id="prerequisites">
@@ -96,7 +94,7 @@ bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_sagemaker.sh
 <section id="prepare-graph-data">
 <h4>Prepare graph data<a class="headerlink" href="#prepare-graph-data" title="Permalink to this heading">#</a></h4>
 <p>Unlike GraphStorm’s <a class="reference internal" href="tutorials-quick-start#quick-start-standalone"><span class="std std-ref">Standalone mode</span></a> and <a class="reference internal" href="scale-distributed"><span class="std std-ref">the Distributed mode</span></a>, which rely on local disk or shared file system to store the partitioned graph, SageMaker utilizes Amazon S3 as the shared data storage for distributing partitioned graphs and the configuration YAML file.</p>
-<p>This tutorial uses the same three-partition OGB-MAG graph and the Link Prediction task as those introduced in the <a class="reference internal" href="scale-distributed-partition-a-graph"><span class="std std-ref">Partition a Graph</span></a> section of the <a class="reference internal" href="scale-distributed"><span class="std std-ref">Use GraphStorm in a Distributed Cluster</span></a> tutorial. After generating the partitioned OGB-MAG graphs, use the following commands to upload them and the configuration YAML file to an S3 bucket.</p>
+<p>This tutorial uses the same three-partition OGB-MAG graph and the Link Prediction task as those introduced in the <a class="reference internal" href="scale-distributed#partition-a-graph"><span class="std std-ref">Partition a Graph</span></a> section of the <a class="reference internal" href="scale-distributed"><span class="std std-ref">Use GraphStorm in a Distributed Cluster</span></a> tutorial. After generating the partitioned OGB-MAG graphs, use the following commands to upload them and the configuration YAML file to an S3 bucket.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>aws<span class="w"> </span>s3<span class="w"> </span>cp<span class="w"> </span>--recursive<span class="w"> </span>/data/ogbn_mag_lp_3p<span class="w"> </span>s3://&lt;PATH_TO_DATA&gt;/ogbn_mag_lp_3p
 aws<span class="w"> </span>s3<span class="w"> </span>cp<span class="w"> </span>/graphstorm/training_scripts/gsgnn_lp/mag_lp.yaml<span class="w"> </span>s3://&lt;PATH_TO_TRAINING_CONFIG&gt;/mag_lp.yaml
 </pre></div>
@@ -360,5 +358,3 @@ pip<span class="w"> </span>install<span class="w"> </span><span class="nv">dgl</
 </section>
 </section>
 </section>
-
-        </article>
