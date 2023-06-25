@@ -82,7 +82,7 @@
 </section>
 <section id="an-example">
 <h3>An example<a class="headerlink" href="#an-example" title="Permalink to this heading">#</a></h3>
-<p>Below shows an example that contains one node type and an edge type. For a real example, please refer to the <a class="reference internal" href="../tutorials/own-data.html#input-config"><span class="std std-ref">input JSON file</span></a> used in the <a class="reference internal" href="../tutorials/own-data.html#use-own-data"><span class="std std-ref">Use Your Own Graphs Tutorial</span></a>.</p>
+<p>Below shows an example that contains one node type and an edge type. For a real example, please refer to the <a class="reference internal" href="../tutorials/own-data.html#input-config"><span class="std std-ref">input JSON file</span></a> used in the <a class="reference internal" href="tutorials-own-data"><span class="std std-ref">Use Your Own Graphs Tutorial</span></a>.</p>
 <div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="p p-Indicator">{</span>
 <span class="nt">    nodes</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span>
 <span class="w">        </span><span class="p p-Indicator">{</span>
