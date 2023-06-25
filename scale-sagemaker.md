@@ -218,7 +218,7 @@ pip<span class="w"> </span>install<span class="w"> </span><span class="nv">dgl</
 </pre></div>
 </div>
 <ol class="arabic simple" start="4">
-<li><p>Build a SageMaker compatible Docker image following the <a class="reference internal" href="#build-sagemaker-docker"><span class="std std-ref">Step 1</span></a>.</p></li>
+<li><p>Build a SageMaker compatible Docker image following the <a class="reference internal" href="#step-1-build-a-sagemaker-compatible-docker-image"><span class="std std-ref">Step 1</span></a>.</p></li>
 <li><p>Follow the <a class="reference external" href="https://docs.docker.com/compose/install/linux/">Docker Compose</a> documentation to install Docker Compose.</p></li>
 </ol>
 </section>
