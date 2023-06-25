@@ -19,7 +19,7 @@
 </div>
 <section id="prepare-raw-data">
 <h2>Prepare Raw Data<a class="headerlink" href="#prepare-raw-data" title="Permalink to this heading">#</a></h2>
-<p>This tutorial will use the same ACM data as the <a class="reference internal" href="../tutorials/own-data.html#use-own-data"><span class="std std-ref">Use Your Own Data</span></a> tutorial to demonstrate how to prepare text as node features.</p>
+<p>This tutorial will use the same ACM data as the <a class="reference internal" href="tutorials-own-data"><span class="std std-ref">Use Your Own Data</span></a> tutorial to demonstrate how to prepare text as node features.</p>
 <p>First go the <code class="docutils literal notranslate"><span class="pre">/graphstorm/examples/</span></code> folder.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>/graphstorm/examples
 </pre></div>
@@ -28,7 +28,7 @@
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>/graphstorm/examples/acm_data.py<span class="w"> </span>--output-path<span class="w"> </span>/tmp/acm_raw<span class="w"> </span>--output-type<span class="w"> </span>raw_w_text
 </pre></div>
 </div>
-<p>Once successful, the command will create a set of folders and files under the <code class="docutils literal notranslate"><span class="pre">/tmp/acm_raw/</span></code> folder ,similar to the <a class="reference internal" href="../tutorials/own-data.html#acm-raw-data-output"><span class="std std-ref">outputs</span></a> in the <a class="reference internal" href="../tutorials/own-data.html#use-own-data"><span class="std std-ref">Use Your Own Data</span></a> tutorial. But the contents of the <code class="docutils literal notranslate"><span class="pre">config.json</span></code> file have a few extra lines that list the text feature columns and specify how they should be processed during graph contruction.</p>
+<p>Once successful, the command will create a set of folders and files under the <code class="docutils literal notranslate"><span class="pre">/tmp/acm_raw/</span></code> folder ,similar to the <a class="reference internal" href="../tutorials/own-data.html#acm-raw-data-output"><span class="std std-ref">outputs</span></a> in the <a class="reference internal" href="tutorials-own-data"><span class="std std-ref">Use Your Own Data</span></a> tutorial. But the contents of the <code class="docutils literal notranslate"><span class="pre">config.json</span></code> file have a few extra lines that list the text feature columns and specify how they should be processed during graph contruction.</p>
 <p>The following snippet shows the information of <code class="docutils literal notranslate"><span class="pre">author</span></code> nodes. It indicates that the “<strong>text</strong>” column contains text features, and it require the GraphStorm’s graph contruction tool to use a <a class="reference external" href="https://huggingface.co/models">HuggingFace BERT model</a> named <code class="docutils literal notranslate"><span class="pre">bert-base-uncased</span></code> to tokenize these text features during construction.</p>
 <div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="nt">&quot;nodes&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">    </span><span class="p">{</span>
