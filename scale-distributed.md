@@ -80,6 +80,7 @@
 <span class="w">                                                </span>--num-trainers-per-machine<span class="w"> </span><span class="m">4</span><span class="w"> </span><span class="se">\</span>
 <span class="w">                                                </span>--target-etypes<span class="w"> </span>author,writes,paper<span class="w"> </span><span class="se">\</span>
 <span class="w">                                                </span>--output<span class="w"> </span>/data/ogbn_mag_lp_3p
+<span class="w">                                                </span>--save-mappings<span class="w"> </span>
 </pre></div>
 </div>
 <p>After this command completes successfully, the partitioned OGBN-MAG graph is stored in the <code class="docutils literal notranslate"><span class="pre">/data/ogbn_mag_lp_3p</span></code> folder whose structure is like the diagram below. Because the <code class="docutils literal notranslate"><span class="pre">/data/</span></code> folder is a shared filesystem, all instances in the cluster can access these files.</p>
