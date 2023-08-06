@@ -33,19 +33,20 @@
 
 <span class="nb">cd</span><span class="w"> </span>/path-to-graphstorm/docker/
 
-bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_sagemaker.sh<span class="w"> </span>/path-to-graphstorm/<span class="w"> </span>&lt;DOCKER_NAME&gt;<span class="w"> </span>&lt;DOCKER_TAG&gt;
+bash<span class="w"> </span>/path-to-graphstorm/docker/build_docker_sagemaker.sh<span class="w"> </span>/path-to-graphstorm/<span class="w"> </span>&lt;DOCKER_TYPE&gt;<span class="w"> </span>&lt;DOCKER_NAME&gt;<span class="w"> </span>&lt;DOCKER_TAG&gt;
 </pre></div>
 </div>
-<p>The <code class="docutils literal notranslate"><span class="pre">build_docker_sagemaker.sh</span></code> script takes three arguments:</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">build_docker_sagemaker.sh</span></code> script takes four arguments:</p>
 <ol class="arabic simple">
 <li><p><strong>path-to-graphstorm</strong> (<strong>required</strong>), is the absolute path of the <code class="docutils literal notranslate"><span class="pre">graphstorm</span></code> folder, where you cloned the GraphStorm source code. For example, the path could be <code class="docutils literal notranslate"><span class="pre">/code/graphstorm</span></code>.</p></li>
+<li><p><strong>DOCKER_TYPE</strong> (optional), is the docker type of the to-be built Docker image. There are two options: <code class="docutils literal notranslate"><span class="pre">cpu</span></code> for building CPU-compatible images, and <code class="docutils literal notranslate"><span class="pre">gpu</span></code> for building Nvidia GPU-compatible images. Default is <code class="docutils literal notranslate"><span class="pre">gpu</span></code>.</p></li>
 <li><p><strong>DOCKER_NAME</strong> (optional), is the assigned name of the to-be built Docker image. Default is <code class="docutils literal notranslate"><span class="pre">graphstorm</span></code>.</p></li>
 </ol>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>In order to upload the GraphStorm SageMaker Docker image to Amazon ECR, users need to define the &lt;DOCKER_NAME&gt; to include the ECR URI string, <strong>&lt;AWS_ACCOUNT_ID&gt;.dkr.ecr.&lt;REGION&gt;.amazonaws.com/</strong>, e.g., <code class="docutils literal notranslate"><span class="pre">888888888888.dkr.ecr.us-east-1.amazonaws.com/graphstorm</span></code>.</p>
 </div>
-<ol class="arabic simple" start="3">
+<ol class="arabic simple" start="4">
 <li><p><strong>DOCKER_TAG</strong> (optional), is the assigned tag name of the to-be built Docker image. Default is <code class="docutils literal notranslate"><span class="pre">sm</span></code>.</p></li>
 </ol>
 <p>Once the <code class="docutils literal notranslate"><span class="pre">build_docker_sagemaker.sh</span></code> command completes successfully, there will be a Docker image, named <code class="docutils literal notranslate"><span class="pre">&lt;DOCKER_NAME&gt;:&lt;DOCKER_TAG&gt;</span></code>, such as <code class="docutils literal notranslate"><span class="pre">888888888888.dkr.ecr.us-east-1.amazonaws.com/graphstorm:sm</span></code>, in the local repository, which could be listed by running:</p>
