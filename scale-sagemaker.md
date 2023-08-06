@@ -193,23 +193,9 @@ aws<span class="w"> </span>s3<span class="w"> </span>ls<span class="w"> </span>s
 </pre></div>
 </div>
 <ol class="arabic simple" start="2">
-<li><p>Clone GraphStorm and install dependencies.</p></li>
+<li><p>Clone GraphStorm code.</p></li>
 </ol>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/awslabs/graphstorm.git
-
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">boto3</span><span class="o">==</span><span class="m">1</span>.26.126
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">botocore</span><span class="o">==</span><span class="m">1</span>.29.126
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">h5py</span><span class="o">==</span><span class="m">3</span>.8.0
-pip<span class="w"> </span>install<span class="w"> </span>scipy
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">tqdm</span><span class="o">==</span><span class="m">4</span>.65.0
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">pyarrow</span><span class="o">==</span><span class="m">12</span>.0.0
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">transformers</span><span class="o">==</span><span class="m">4</span>.28.1
-pip<span class="w"> </span>install<span class="w"> </span>pandas
-pip<span class="w"> </span>install<span class="w"> </span>scikit-learn
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">ogb</span><span class="o">==</span><span class="m">1</span>.3.6
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">psutil</span><span class="o">==</span><span class="m">5</span>.9.5
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">torch</span><span class="o">==</span><span class="m">1</span>.13.1+cu116<span class="w"> </span>--extra-index-url<span class="w"> </span>https://download.pytorch.org/whl/cu116
-pip<span class="w"> </span>install<span class="w"> </span><span class="nv">dgl</span><span class="o">==</span><span class="m">1</span>.0.3+cu117<span class="w"> </span>-f<span class="w"> </span>https://data.dgl.ai/wheels/cu117/repo.html
 </pre></div>
 </div>
 <ol class="arabic simple" start="3">
