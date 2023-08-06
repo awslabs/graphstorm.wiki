@@ -16,10 +16,13 @@
 </li>
 </ul>
 <p>This tutorial will use GraphStorm’s built-in OGB-arxiv dataset for a node classification task to demonstrate these three steps.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>All commands below are designed to run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="install-env-setup#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare your environment.</p>
-<p>If you <a class="reference internal" href="install-env-setup#2-setup-graphstorm-with-pip-packages"><span class="std std-ref">set up the GraphStorm environment with pip Packages</span></a>, please replace all occurrences of “2222” in the argument <code class="docutils literal notranslate"><span class="pre">--ssh-port</span></code> with <strong>22</strong>, and clone GraphStorm toolkits.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<ul class="simple">
+<li><p>All commands below are designed to run in a GraphStorm Docker container. Please refer to the <a class="reference internal" href="../install/env-setup.html#setup"><span class="std std-ref">GraphStorm Docker environment setup</span></a> to prepare the Docker container environment.</p></li>
+<li><p>If you set up the <a class="reference internal" href="../install/env-setup.html#setup-pip"><span class="std std-ref">GraphStorm environment with pip Packages</span></a>, please replace all occurrences of “2222” in the argument <code class="docutils literal notranslate"><span class="pre">--ssh-port</span></code> with <strong>22</strong>, and clone GraphStorm toolkits.</p></li>
+<li><p>If use this method to setup GraphStorm environment, you may need to replace the <code class="docutils literal notranslate"><span class="pre">python3</span></code> command with <code class="docutils literal notranslate"><span class="pre">python</span></code>, depending on your Python versions.</p></li>
+</ul>
 </div>
 <section id="download-and-partition-ogb-arxiv-data">
 <h2>Download  and Partition OGB-arxiv Data<a class="headerlink" href="#download-and-partition-ogb-arxiv-data" title="Permalink to this heading">#</a></h2>
