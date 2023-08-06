@@ -1,5 +1,3 @@
-        <article role="main">
-          <section id="graphstorm-advanced-usages">
 <span id="advanced-usages"></span><h1>GraphStorm Advanced Usages<a class="headerlink" href="#graphstorm-advanced-usages" title="Permalink to this heading">#</a></h1>
 <section id="prevent-information-leakage-in-link-prediction">
 <h2>Prevent Information Leakage in Link Prediction<a class="headerlink" href="#prevent-information-leakage-in-link-prediction" title="Permalink to this heading">#</a></h2>
@@ -17,5 +15,3 @@
 <p>With DGL 1.0.4, <code class="docutils literal notranslate"><span class="pre">fast_localuniform``dataloader</span> <span class="pre">can</span> <span class="pre">speedup</span> <span class="pre">2.4X</span> <span class="pre">over</span> <span class="pre">``localuniform</span></code> dataloader on training a 2 layer RGCN on MAG dataset on four g5.48x instances.</p>
 </section>
 </section>
-
-        </article>
