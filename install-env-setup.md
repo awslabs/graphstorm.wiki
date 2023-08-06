@@ -25,13 +25,15 @@
 </section>
 <section id="install-dependencies">
 <h3>Install Dependencies<a class="headerlink" href="#install-dependencies" title="Permalink to this heading">#</a></h3>
-<p>Users should install DGL that is the core dependency of GraphStorm using the following commands.</p>
+<p>Users should install PyTorch v1.13.1 and DGL v1.0.4 that is the core dependency of GraphStorm using the following commands.</p>
 <p>For Nvidia GPU environment:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="nv">dgl</span><span class="o">==</span><span class="m">1</span>.0.4+cu117<span class="w"> </span>-f<span class="w"> </span>https://data.dgl.ai/wheels/cu117/repo.html
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="nv">torch</span><span class="o">==</span><span class="m">1</span>.13.1+cu116<span class="w"> </span>--extra-index-url<span class="w"> </span>https://download.pytorch.org/whl/cu116
+pip<span class="w"> </span>install<span class="w"> </span><span class="nv">dgl</span><span class="o">==</span><span class="m">1</span>.0.4+cu117<span class="w"> </span>-f<span class="w"> </span>https://data.dgl.ai/wheels/cu117/repo.html
 </pre></div>
 </div>
 <p>For CPU environment:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="nv">dgl</span><span class="o">==</span><span class="m">1</span>.0.4<span class="w"> </span>-f<span class="w"> </span>https://data.dgl.ai/wheels-internal/repo.html
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="nv">torch</span><span class="o">==</span><span class="m">1</span>.13.1+cpu<span class="w"> </span>--extra-index-url<span class="w"> </span>https://download.pytorch.org/whl/cpu
+pip<span class="w"> </span>install<span class="w"> </span><span class="nv">dgl</span><span class="o">==</span><span class="m">1</span>.0.4<span class="w"> </span>-f<span class="w"> </span>https://data.dgl.ai/wheels-internal/repo.html
 </pre></div>
 </div>
 </section>
