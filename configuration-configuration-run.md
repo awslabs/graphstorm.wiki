@@ -333,7 +333,7 @@
 </dl>
 </li>
 <li><dl class="simple">
-<dt><strong>num_ffn_layers_in_decoder</strong>: Graphstorm provides this argument as an option to increase the size of the parameters in the output layer. This argument will add an MLP layer after computing the output embeddings for each node type. It accepts an integer greater than zero. Generally, <cite>embeds = MLP(h)</cite> for each node in the output layers. If the input here is n, it could add n feedforward neural network layers here.</dt><dd><ul>
+<dt><strong>num_ffn_layers_in_decoder</strong>: Graphstorm provides this argument as an option to increase the size of the parameters in the decoder layer. This argument will add an MLP layer before the last layer of a decoder. If the input here is n, it could add n feedforward neural network layers. Please note, it is only effective when the decoder is an <code class="docutils literal notranslate"><span class="pre">MLPEdgeDecoder</span></code> or an <code class="docutils literal notranslate"><span class="pre">MLPEFeatEdgeDecoder</span></code>. Support for other decoders will be added later.</dt><dd><ul>
 <li><p>Yaml: <code class="docutils literal notranslate"><span class="pre">num_ffn_layers_in_decoder:</span> <span class="pre">1</span></code></p></li>
 <li><p>Argument: <code class="docutils literal notranslate"><span class="pre">--num-ffn-layers-in-decoder</span> <span class="pre">1</span></code></p></li>
 <li><p>Default value: <code class="docutils literal notranslate"><span class="pre">0</span></code></p></li>
