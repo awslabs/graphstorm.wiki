@@ -1,3 +1,5 @@
+<h1 style="background-color:powderblue;">[Deprecated!] GraphStorm documentations have moved to <a href="https://graphstorm.readthedocs.io/en/latest/">graphstorm.readthedocs.io</a>.</h1>
+
 <h1>Welcome to the GraphStorm v0.1.2 Documentation and Tutorials<a class="headerlink" href="#welcome-to-the-graphstorm-documentation-and-tutorials" title="Permalink to this heading">#</a></h1>
 <div class="toctree-wrapper compound">
 </div>
